@@ -1,0 +1,95 @@
+{
+  "version": "mechanical-closure-configuration",
+  "date": "2026-10-15",
+  "scientific_target": "Parameter-dependent nominal fatigue bounds on the archived D17 linear beam tower, retaining common mechanical parameter dependence",
+  "model": {
+    "source_case": "D17_section_rigid",
+    "source_geometry": "89 archived nodes, 228 members, original 4 fixed-base nodes and 4 rigid top-ring slaves",
+    "theory": "Small-displacement linear Euler-Bernoulli beams",
+    "material": "E and G read from the frozen source case, in N/mm^2",
+    "connection_selection": "all 56 ordinary horizontal crossbar-to-column ends below the special top ring; select from source MemberClass=3 excluding four top-ring members, and choose column-side endpoint by the larger horizontal radius; verify seven levels of eight ends",
+    "spring_axis": "local beam z, which the existing coordinate audit maps to CTJ weak y; both interface rotations are present",
+    "spring": "56 two-sided rotational springs, each local beam z; the same theta applies to all selected endpoints and the stiffness scale of each is 4EI/L",
+    "parameter": "k(theta)=theta*(4*E*I/L) for the selected beam; theta is a dimensionless design stiffness, not an identified CTJ property",
+    "theta_interval": [
+      0.1,
+      10.0
+    ],
+    "theta_reference": 1.0,
+    "theta_direct_grid": "17 equally spaced log10(theta) values over [0.1,10]; also zero-spring and rigid limits as implementation controls, outside the formal uncertainty interval"
+  },
+  "loads_and_target": {
+    "unit_loads": "global master-node Mx, My, Mz; My(theta_direction)=-sin(theta_direction)*Mx+cos(theta_direction)*My",
+    "my_directions_deg": "0:5:355",
+    "circumference_deg": "0:1.25:358.75",
+    "material_points": "both ends of all 228 members",
+    "spectra": "unchanged positive-count My/Mz bins from delivered spectra_bins.csv; mean and full range in N mm; cycle weights unmodified",
+    "load_multipliers": [
+      0.8,
+      1.0,
+      1.2
+    ],
+    "kernels": [
+      "inherited clipped tensile-mean correction, Scorr=345 MPa",
+      "range-only without applied-mean correction"
+    ],
+    "resistance": "same continuous FAT45/FAT71 two-branch kernel and member thickness factors as current article",
+    "threshold": 0.8,
+    "scope": "Common-point sum of marginal-channel nominal indices on the registered finite grids.",
+    "kernel_interpretation": "Range-only is the primary engineering kernel for the source as-welded details with undocumented residual stress. Inherited clipped345 is evaluated as a separate algorithmic kernel."
+  },
+  "algebra": {
+    "condensed_operator": "K(theta)=Krigid-P*diag(1/(d_j*(1+theta)))*P transpose; an independently assembled augmented system retains 56 relative rotations",
+    "normalized_ports": "For D=diag(d_j), let B=P*D^(-1/2), Z=Krigid^-1 B, C=B transpose Z=Q diag(mu) Q transpose. Parameter dependence has poles 1+theta-mu_j.",
+    "solution": "u=u0+Z Q diag(1/(1+theta-mu)) Q transpose B transpose u0; physical relative rotations delta=-D^(-1/2) Q diag(1/(1+theta-mu)) Q transpose B transpose u0",
+    "coefficient_set": "each coefficient a(theta)=a0+sum_j r_j/(1+theta-mu_j), with one common theta for all outputs and load directions",
+    "pole_exclusion": "Verify max(mu)<1 with a positive margin and independent released-system SPD; theta>=0 excludes poles",
+    "coefficient_bounds": "For R(theta)=((1+theta)I-C)^(-1), Rlo-Rhi=D positive semidefinite. A coefficient h R(theta) b lies in h(Rlo+Rhi)b/2 plus/minus sqrt(h D h transpose)*sqrt(b transpose D b)/2. Intersect this with a midpoint Taylor bound. If a second-derivative bound proves derivative sign constant, use exact endpoint extrema. These are valid real-arithmetic enclosures, not sampled extrema.",
+    "segmentation": "Union of common-theta subinterval enclosures; combine pointwise scalar bounds and registered direction maxima. Sampled values are attained inner references, never global certificates."
+  },
+  "comparators": [
+    "unsegmented independent coefficient box over full theta range",
+    "common-parameter segmented enclosure with 1,2,4,8,16,32,64 uniform theta subintervals; stop when both endpoint gaps reach the existing tolerance or retain unresolved maximum-64 outcome",
+    "direct condensed-system solve and explicit augmented spring-system solve at protocol nodes for mechanical independent checks",
+    "direct fatigue evaluation on the same registered target grid at protocol theta nodes as attained inner references"
+  ],
+  "primary_metrics": [
+    "outer lower/upper range and attained sample inner range of J(theta)",
+    "absolute and relative tightening versus the unsegmented box",
+    "sufficient all-pass, all-fail, or unresolved classification for the complete prescribed parameter interval",
+    "coefficient enclosure and mechanical residual errors",
+    "preparation, structural solve/recovery and fatigue-evaluation costs, separately"
+  ],
+  "tolerances": {
+    "baseline_displacement_relative_norm": 1e-08,
+    "baseline_force_relative_norm": 1e-08,
+    "equilibrium_relative_scaled": 1e-08,
+    "rank_one_vs_direct_relative": 1e-08,
+    "kernel_dense_vs_grouped_relative": 1e-10,
+    "coefficient_enclosure_relative": 1e-09,
+    "coefficient_enclosure_absolute": 1e-20,
+    "target_range_endpoint_gap_relative": 0.001,
+    "target_range_endpoint_gap_absolute": 1e-06,
+    "floating_point_scope": "Real-arithmetic enclosure proof with double-precision numerical checks. The implementation uses round-to-nearest arithmetic."
+  },
+  "validation_order": [
+    "archived baseline extraction and assembly reproduction",
+    "beam rigid modes and spring/condensation energy identities",
+    "single parameter end-to-end smoke case",
+    "all formal parameter/load/kernel combinations and enclosure refinement",
+    "independent audit of final saved results"
+  ],
+  "cost_controls": "one untimed warm-up and five timed structural query batches; common preparation shown separately; dense direct is an implementation comparator, not a claim against optimized sparse methods",
+  "interpretation_rules": [
+    "Report null sensitivity or zero enclosure gain without selecting a new joint to improve results",
+    "The model uses the archived tower geometry.",
+    "This spring is not the archived fixed-root CTJ MIX chord",
+    "Separate physical design-parameter variability from numerical truncation error",
+    "No new fatigue-life calibration or algorithm speedup is promised",
+    "The configuration extension is exploratory after a null configuration result, even though its own evaluation protocol was frozen before configuration outcomes."
+  ],
+  "reason": "The fixed first-connection configuration produced negligible tower-index variation and no parameter-box penalty. Preserve that null result; test the entire documented ordinary CTJ family as a systematic joint-model design scenario, without selecting a sensitive subset.",
+  "parent_protocol_sha256": "c2f0cfd3b498b05c55adb353ac49b66c7dfcf8461f3dd22c965dc147c628c9c5",
+  "single_results_sha256": "b23068851b849f71c28bc97f53b47bcdb0568dc8d0270c8c76ac7f2155201a92",
+  "predecessor_protocol_sha256": "c9478d774dc000162e36fd090095fc3daa5359321e2726a6c3bf9871ae3e0ec0"
+}

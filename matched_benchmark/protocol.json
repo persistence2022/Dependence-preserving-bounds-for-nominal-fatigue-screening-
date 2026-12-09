@@ -1,0 +1,43 @@
+{
+  "domain": [
+    0.1,
+    10.0
+  ],
+  "loads": [
+    1.0,
+    1.075,
+    1.08
+  ],
+  "kernels": [
+    "range_only",
+    "inherited_mean"
+  ],
+  "segments": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "methods": [
+    "endpoint_estimate",
+    "taylor_certified",
+    "derivative_endpoint_certified",
+    "hybrid"
+  ],
+  "timed_repeats": 3,
+  "warmup": "one complete untimed repetition at each scenario/budget/method",
+  "threshold": 0.8,
+  "coverage_tolerance": 1E-10,
+  "coefficient_tolerance": "1e-20 + 1e-10 max(abs(sample),abs(bounds))",
+  "common_pruning": "union of original hybrid whole-domain retained points across six kernel/load settings; omitted points excluded only by analytic upper < whole-target lower",
+  "attained_reference": "union of 17 logarithmic nodes and 129 uniformly spaced nodes (all 64-segment endpoints and midpoints)",
+  "method_identity": "common-target scalar comparators derived from endpoint, Taylor and operator-order constructions",
+  "timing": "method-specific coefficient evaluation, derivative certification and fatigue propagation; independent checks excluded; common assembly and pruning reported separately",
+  "endpoint_estimate": "endpoint coefficient hulls without a monotonicity proof, reported as estimates only",
+  "taylor_certified": "midpoint linearization with analytic second derivative remainder; certified derivative sign permits exact endpoint substitution",
+  "derivative_endpoint_certified": "operator-order interval for the squared resolvent certifies derivative sign; endpoint hull if certified, otherwise analytic Taylor remainder interval",
+  "hybrid": "existing intersection of resolvent and Taylor enclosures with second-derivative sign certification"
+}

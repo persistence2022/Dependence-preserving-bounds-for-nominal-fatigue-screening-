@@ -1,0 +1,1293 @@
+{
+  "Version": "analysis",
+  "CreatedAt": "2026-09-15",
+  "Title": "Connection model adequacy and nominal fatigue constraints in lattice wind turbine towers",
+  "Cases": [
+    {
+      "CaseID": "D17_section_legacy",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "legacy",
+      "Primary": true,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_section_plate_to_leg",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_to_leg",
+      "Primary": true,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_section_plate_all_conditional",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_all_conditional",
+      "Primary": true,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_section_rigid",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "rigid",
+      "Primary": true,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_ratio_legacy",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_ratio_plate_to_leg",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_ratio_plate_all_conditional",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D17_ratio_rigid",
+      "GeometryGroup": "D17",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 17000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_section_legacy",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_section_plate_to_leg",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_section_plate_all_conditional",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_section_rigid",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_ratio_legacy",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_ratio_plate_to_leg",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_ratio_plate_all_conditional",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D15_ratio_rigid",
+      "GeometryGroup": "D15",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 15000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_section_legacy",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_section_plate_to_leg",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_section_plate_all_conditional",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_section_rigid",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_ratio_legacy",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_ratio_plate_to_leg",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_ratio_plate_all_conditional",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "D19_ratio_rigid",
+      "GeometryGroup": "D19",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 19000,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_section_legacy",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_section_plate_to_leg",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_section_plate_all_conditional",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_section_rigid",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_section",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_ratio_legacy",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "legacy",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_ratio_plate_to_leg",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_to_leg",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_ratio_plate_all_conditional",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "plate_all_conditional",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    },
+    {
+      "CaseID": "B12_ratio_rigid",
+      "GeometryGroup": "B12",
+      "SectionInterpretation": "printed_ratio_sensitivity",
+      "Scheme": "rigid",
+      "Primary": false,
+      "Spec": {
+        "Db_mm": 16970.562748477143,
+        "Nseg": 7,
+        "LatticeHeight_mm": 81900,
+        "LoadHeight_mm": 87500,
+        "TotalHeight_mm": 180000,
+        "LegD_mm": [
+          1100,
+          1100,
+          1000,
+          1000,
+          1100,
+          1100,
+          1100
+        ],
+        "LegT_mm": [
+          30,
+          30,
+          26,
+          26,
+          22,
+          22,
+          22
+        ],
+        "DiagonalD_mm": 325,
+        "DiagonalT_mm": 9,
+        "CrossbarD_mm": 203,
+        "CrossbarT_mm": 6
+      }
+    }
+  ],
+  "Angles": {
+    "ULS_deg": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165,
+      180,
+      195,
+      210,
+      225,
+      240,
+      255,
+      270,
+      285,
+      300,
+      315,
+      330,
+      345
+    ],
+    "My_deg": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      130,
+      135,
+      140,
+      145,
+      150,
+      155,
+      160,
+      165,
+      170,
+      175,
+      180,
+      185,
+      190,
+      195,
+      200,
+      205,
+      210,
+      215,
+      220,
+      225,
+      230,
+      235,
+      240,
+      245,
+      250,
+      255,
+      260,
+      265,
+      270,
+      275,
+      280,
+      285,
+      290,
+      295,
+      300,
+      305,
+      310,
+      315,
+      320,
+      325,
+      330,
+      335,
+      340,
+      345,
+      350,
+      355
+    ]
+  },
+  "Controls": {
+    "MaxThreads": 4,
+    "CommonNominalAllowable": 1.0,
+    "GlobalCompliancePlanningPercent": 2.0,
+    "LocalIndexPlanningPercent": 10.0,
+    "NearZeroIndex": 1e-08,
+    "NumericalResidualTolerance": 1e-07
+  },
+  "Units": {
+    "Length": "mm",
+    "Force": "N",
+    "Moment": "N mm",
+    "Stress": "MPa",
+    "Mass": "kg",
+    "Rotation": "rad"
+  },
+  "Scope": "Deterministic finite-grid comparisons of prescribed geometries and release assumptions. Legacy and plate-coordinate axes provide an implementation diagnostic. The X-diagonal relation and release conditions are prescribed model assumptions.",
+  "Comparisons": [
+    "matched geometry and sections: legacy vs plate_to_leg",
+    "matched geometry and sections: plate_to_leg vs plate_all_conditional",
+    "rigid limit vs plate_to_leg",
+    "D17 vs B12 rounding sensitivity",
+    "printed section vs printed D/t-derived diameter sensitivity",
+    "D15 and D19 deterministic geometric extension"
+  ],
+  "Restrictions": [
+    "Prescribed source geometry",
+    "Channel-marginal spectra",
+    "Static linear nominal-stress calculations",
+    "Deterministic case comparisons",
+    "Direct deterministic calculations"
+  ]
+}

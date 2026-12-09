@@ -1,0 +1,67 @@
+[
+  {
+    "file": "baseline_parameter_enclosures.csv",
+    "bytes": 9128,
+    "sha256": "2be46feaed39495da34cbc35bea3ae487b914e8e99e5a48a7c966a122d360dd9"
+  },
+  {
+    "file": "inputs/baseline_local_forces.csv",
+    "bytes": 194291,
+    "sha256": "312fb456219d578794574fe4f280ea26d05a3e0a297255a0d9a2be4ac8aaea49"
+  },
+  {
+    "file": "inputs/baseline_unit_compliance.csv",
+    "bytes": 845,
+    "sha256": "57c983a9e8597bd4d0f8ced4fddbc7c6f3be455259930aa04f282ce908b9112a"
+  },
+  {
+    "file": "inputs/baseline_unit_displacements.csv",
+    "bytes": 72239,
+    "sha256": "2610639c96a67aa47109df137e0666c58d0024e38fc4018f932c8a9b7b4527cc"
+  },
+  {
+    "file": "inputs/members.csv",
+    "bytes": 24793,
+    "sha256": "f0a53fa264f5df4fb0cd6e69a367f08ddc51df7ee1fc290cb38a3287feec9b65"
+  },
+  {
+    "file": "inputs/model_parameters.json",
+    "bytes": 786,
+    "sha256": "58061423215dfe024d312eec2b9bcca4312d012e46e66d25a4d012c93e45a512"
+  },
+  {
+    "file": "inputs/nodes.csv",
+    "bytes": 2994,
+    "sha256": "945346366c86ba7ac5312adb068d9273cadb68846edc3fe77adb01704e2c6028"
+  },
+  {
+    "file": "inputs/spectra_bins.csv",
+    "bytes": 155525,
+    "sha256": "9a87a43650a5445ae558a80f6736788f3ac0f3c1538a3ebe8bcdabd3e7e1bb62"
+  },
+  {
+    "file": "protocol.json",
+    "bytes": 4470,
+    "sha256": "371157fea1df8873abe7780344f845c5aaad87e58d4f9c1aadd18f9dfc474d04"
+  },
+  {
+    "file": "run_near_threshold.m",
+    "bytes": 17279,
+    "sha256": "77d44bc1dbf1ebed8c3d7262a5884e6fa2e26ed976739539cfc40aad471e9fc9"
+  },
+  {
+    "file": "run_near_threshold.py",
+    "bytes": 9707,
+    "sha256": "19db0d90cc551c8afdeb674a946c8e2c21df799f3980e44132609c7c6ab6677a"
+  },
+  {
+    "file": "tower_core.py",
+    "bytes": 9915,
+    "sha256": "917a0c9fa54d2dbcf54087b29cf2c1dea075c064919d054c05922eb3bfad4427"
+  },
+  {
+    "file": "tower_family.py",
+    "bytes": 6551,
+    "sha256": "1dfacccc28e64da8dfdfe53e60bb1b8a6797d3ea519953187cc091b1c134abb0"
+  }
+]

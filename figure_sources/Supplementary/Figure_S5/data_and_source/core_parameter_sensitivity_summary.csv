@@ -1,0 +1,21 @@
+﻿CaseID,Scenario,S_corr_MPa,MeanCorrection,Members,SignedMaxAtArchivedPoints,UpperMax,PositiveEnvelopeMax,DomainInvalidMembers,PositiveEnvelopeBelowSigned,MedianSignedRatioToNominal,MaxSignedRatioToNominal,Interpretation
+D17_section_legacy,S_corr_x1.0,345.0,True,228,0.5870893953386432,0.5870966489522181,0.5717537709849223,0,56,1.0,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_legacy,S_corr_x0.8,276.0,True,228,0.5915955359897476,0.5916029036799756,0.5722769449391515,0,56,1.0076226702813906,1.1432528701074711,Scenario comparisons at the same archived evaluation points.
+D17_section_legacy,S_corr_x1.2,414.0,True,228,0.5841259440482305,0.5841331229477573,0.5714091324618737,0,56,0.9949859695200205,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_legacy,S_corr_x1.5,517.5,True,228,0.5811955802830311,0.5812026855170699,0.5710676018090485,0,56,0.990030133649644,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_legacy,range_only_same_archived_point,345.0,False,228,0.5697248407180322,0.5697316614273774,0.5697316614273774,0,0,0.9707673801897726,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_all_conditional,S_corr_x1.0,345.0,True,228,0.5542784687561353,0.5542863657993977,0.5399906013571981,0,60,1.0,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_all_conditional,S_corr_x0.8,276.0,True,228,0.5584955091665853,0.5585035338968138,0.5404745153681261,0,60,1.0074536972883463,1.1431722500632346,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_all_conditional,S_corr_x1.2,414.0,True,228,0.5515064769435999,0.5515142903998016,0.5396718777751953,0,60,0.9950946839875761,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_all_conditional,S_corr_x1.5,517.5,True,228,0.5487666233292795,0.5487743544035808,0.5393562731730409,0,60,0.9902430245008437,0.9999999999999999,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_all_conditional,range_only_same_archived_point,345.0,False,228,0.5381169453103416,0.5381243584975401,0.5381243584975401,0,0,0.9713668080967732,0.9999999999999999,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_to_leg,S_corr_x1.0,345.0,True,228,0.5903567669675944,0.5972943957332355,0.58168063377503,0,56,1.0,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_to_leg,S_corr_x0.8,276.0,True,228,0.5948893461615397,0.6018910368490062,0.5822130845424758,0,56,1.007625025038325,1.143247502642493,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_to_leg,S_corr_x1.2,414.0,True,228,0.5873754156960016,0.5942757489357777,0.5813301497281187,0,56,0.9949841562639345,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_to_leg,S_corr_x1.5,517.5,True,228,0.5844255532588931,0.5912898515828429,0.5809814467229344,0,56,0.9900262314033164,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_plate_to_leg,range_only_same_archived_point,345.0,False,228,0.5796126737310464,0.5796158807712725,0.5796158807712725,0,0,0.9707556586781787,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_rigid,S_corr_x1.0,345.0,True,228,0.6112889227530892,0.6114795348766372,0.5954749523153379,0,60,1.0,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_rigid,S_corr_x0.8,276.0,True,228,0.6160270720676213,0.6162221319740128,0.5960293496064475,0,60,1.007657621101273,1.143151802768387,Scenario comparisons at the same archived evaluation points.
+D17_section_rigid,S_corr_x1.2,414.0,True,228,0.6081776943266576,0.608365418636948,0.5951100030578987,0,60,0.9949613691268671,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_rigid,S_corr_x1.5,517.5,True,228,0.6051036661377102,0.6052885627201154,0.5947487851918325,0,60,0.9899717349095791,1.0,Scenario comparisons at the same archived evaluation points.
+D17_section_rigid,range_only_same_archived_point,345.0,False,228,0.5931659525019981,0.5933401096253442,0.5933401096253442,0,0,0.9705646141373547,1.0,Scenario comparisons at the same archived evaluation points.

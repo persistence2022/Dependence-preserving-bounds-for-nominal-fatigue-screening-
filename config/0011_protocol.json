@@ -1,0 +1,80 @@
+{
+  "Version": "local",
+  "ProtocolRecordedDateAsiaShanghai": "2026-10-13",
+  "Scope": "Reanalysis of archived A24 and A20MATCH endpoint pairs.",
+  "HypothesisMatrix": [
+    {
+      "ID": "L1",
+      "Input": "70 archived physical endpoint actions and coordinate states, 24 candidate-reference pairs",
+      "Method": "Raw evidence consistency, candidate minus matched MIX endpoint",
+      "Output": "Six dimensional action errors and weak-axis output error",
+      "Metric": "N for Fx,Fy,Fz; N mm for Mx,My,Mz; percentages explicitly identify denominator",
+      "Rule": "No universal 2% engineering acceptance threshold. Report all 20 primary and four control pairs; flag any B1 weak-output worsening rather than discard it.",
+      "DirectEvidence": "local_component_errors.csv; local_case_metrics.csv"
+    },
+    {
+      "ID": "L2",
+      "Input": "Central and one-sided archived chord matrices, candidate-MIX state and action differences",
+      "Method": "z = solve(Kbb transpose,Kab transpose); eta = delta p - K delta q",
+      "Output": "delta p_a = z transpose delta p_b + Ks delta q_a + eta_a - z transpose eta_b",
+      "Metric": "Dimensional decomposition, closure, projection discrepancy",
+      "Rule": "Numerical identity closure <= 1e-8 N mm + 1e-10 times largest term. Identity closure verifies arithmetic only; eta uses the reference solution and does not certify a predictor.",
+      "DirectEvidence": "local_projection_decomposition.csv; matrix_diagnostics.csv"
+    },
+    {
+      "ID": "L3",
+      "Input": "Same endpoint errors and same physical operator under declared reference-length changes",
+      "Method": "q_L = diag(200/L,200/L,200/L,1,1,1) q; p_L = inverse transpose(T) p; K_L = inverse transpose(T) K inverse(T)",
+      "Output": "Euclidean and covariant norms, invariant target projection",
+      "Metric": "Norm ratios and projection drift in N mm",
+      "Rule": "Target projection and covariant norm invariant to relative 1e-10 plus absolute 1e-8 N mm. Euclidean norm changes are coordinate effects, not changed mechanical accuracy.",
+      "DirectEvidence": "normalization_sensitivity.csv"
+    },
+    {
+      "ID": "L4",
+      "Input": "Archived central chord matrix used as a fixed linear operator; constructed equal-norm residual vectors",
+      "Method": "Rotate residual between target-adjoint aligned and orthogonal directions; solve linear complementary state",
+      "Output": "Equal residual norms but distinct target errors",
+      "Metric": "Residual norm, projection cosine, exact linear target output",
+      "Rule": "Constructed aligned output = R norm(z); orthogonal output approximately zero. This distinguishes residual magnitude from output sensitivity algebraically; it is not an identified nonlinear CTJ cause.",
+      "DirectEvidence": "synthetic_alignment.csv"
+    }
+  ],
+  "SourceRootRelativeToProject": "Submission Materials/Code and Data",
+  "InputRelativeToSourceRoot": "03_inputs/local_depth/analysis_inputs.json",
+  "BaseLength_mm": 200,
+  "ScaleLengths_mm": [
+    20,
+    50,
+    100,
+    200,
+    400,
+    1000,
+    2000
+  ],
+  "SyntheticResidualNorm_Nmm": 100,
+  "SyntheticAngles_deg": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180
+  ],
+  "RandomSeed": 0,
+  "Randomness": "None; deterministic basis and fixed angle grid.",
+  "ImplementationAbsoluteTolerance_Nmm": 1e-08,
+  "ImplementationRelativeTolerance": 1e-10,
+  "Uncertainty": "Deterministic endpoint set. No statistical confidence interval, independent-sample count, physical calibration uncertainty, or solver/contact error bound is inferred.",
+  "A20Interpretation": "A20MATCH changes both the mesh and the individual assembly bolt forces.",
+  "CommonCondition": "Physical port action p=[200 F; M] and coordinate q=[delta U/200; rotation log]. The physical port matrix is not assumed symmetric or a work-conjugate energy Hessian.",
+  "Cache": "Protocol, source/program hashes, actual Python/NumPy/platform, mode and output-root path bound; force disables cache.",
+  "ExecutionStatusAtProtocolSave": "Not yet executed"
+}

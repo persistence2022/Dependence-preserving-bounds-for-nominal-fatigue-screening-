@@ -1,0 +1,15 @@
+{
+  "Version": "local-attribution",
+  "RecordedDateAsiaShanghai": "2026-10-13",
+  "Selection": "All 24 matched pairs and all nine archived chord variants; detailed illustration of both A20MATCH +/-100 urad comparisons",
+  "Question": "Does target-error worsening follow increased defect magnitude, residual direction, or cancellation between projection and defect?",
+  "Definitions": {
+    "P": "z^T delta p_b, z=Kbb^-T Kab^T",
+    "C": "Ks delta q_a",
+    "E": "eta_a-z^T eta_b, eta=delta p-K delta q",
+    "Cancellation": "1-abs(P+C+E)/(abs(P)+abs(C)+abs(E)); 0 if every term is zero",
+    "ProjectionRatio": "abs(P_B1/P_B0)=norm(r_B1)/norm(r_B0)*abs(cos_B1/cos_B0) for a common z"
+  },
+  "Checks": "Identity closure <=1e-8 Nmm; multiplicative projection-ratio closure <=1e-10 relative+1e-12; source hashes and exact matched reference states",
+  "Interpretation": "Algebraic attribution at matched archived endpoints, evaluated across the specified chord constructions."
+}

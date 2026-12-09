@@ -1,0 +1,39 @@
+{
+  "E": 206000.0,
+  "G": 79000.0,
+  "BaseNodes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "TopSlaveNodes": [
+    85,
+    86,
+    87,
+    88
+  ],
+  "MasterNode": [
+    89
+  ],
+  "NodeCount": 89,
+  "MemberCount": 228,
+  "Units": {
+    "length": "mm",
+    "force": "N",
+    "moment": "N mm",
+    "modulus": "MPa",
+    "rotation": "rad"
+  },
+  "Baseline": "archived D17_section_rigid; source MATLAB result used as independent implementation reference",
+  "SpringElementID": 5,
+  "SpringEnd": 2,
+  "SpringLocalDOF": 12,
+  "Db_mm": 17000.0,
+  "Dt_mm": 17000.0,
+  "Hwt_mm": 87500.0,
+  "Hlattice_mm": 81900.0,
+  "TotalHeight_mm": 180000.0,
+  "StoredLegacyReleaseMaskEntries": 432,
+  "ActualBaselineReleaseScheme": "rigid; k0_release_bases returns zero bases"
+}

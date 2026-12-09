@@ -1,0 +1,90 @@
+{
+  "version": "mechanical-closure-configuration",
+  "date": "2026-10-15",
+  "scientific_target": "Parameter-dependent nominal fatigue bounds on the archived D17 linear beam tower, retaining common mechanical parameter dependence",
+  "model": {
+    "source_case": "D17_section_rigid",
+    "source_geometry": "89 archived nodes, 228 members, original 4 fixed-base nodes and 4 rigid top-ring slaves",
+    "theory": "Small-displacement linear Euler-Bernoulli beams",
+    "material": "E and G read from the frozen source case, in N/mm^2",
+    "connection_selection": "lowest ElementID among ordinary horizontal crossbars; source Element 5, column-side end J at node 5",
+    "spring_axis": "local beam z, which the existing coordinate audit maps to CTJ weak y; both interface rotations are present",
+    "spring": "rotational spring between the existing shared-node rotation and independent beam-end rotation; all other end coordinates remain compatible",
+    "parameter": "k(theta)=theta*(4*E*I/L) for the selected beam; theta is a dimensionless design stiffness, not an identified CTJ property",
+    "theta_interval": [
+      0.1,
+      10.0
+    ],
+    "theta_reference": 1.0,
+    "theta_direct_grid": "17 equally spaced log10(theta) values over [0.1,10]; also zero-spring and rigid limits as implementation controls, outside the formal uncertainty interval"
+  },
+  "loads_and_target": {
+    "unit_loads": "global master-node Mx, My, Mz; My(theta_direction)=-sin(theta_direction)*Mx+cos(theta_direction)*My",
+    "my_directions_deg": "0:5:355",
+    "circumference_deg": "0:1.25:358.75",
+    "material_points": "both ends of all 228 members",
+    "spectra": "unchanged positive-count My/Mz bins from delivered spectra_bins.csv; mean and full range in N mm; cycle weights unmodified",
+    "load_multipliers": [
+      0.8,
+      1.0,
+      1.2
+    ],
+    "kernels": [
+      "inherited clipped tensile-mean correction, Scorr=345 MPa",
+      "range-only without applied-mean correction"
+    ],
+    "resistance": "same continuous FAT45/FAT71 two-branch kernel and member thickness factors as current article",
+    "threshold": 0.8,
+    "scope": "Common-point sum of marginal-channel nominal indices on the registered finite grids."
+  },
+  "algebra": {
+    "condensed_operator": "Kr(theta)=Kr_rigid-p*p'/(d+k(theta)), where p maps the selected beam local stiffness column through the existing constraint matrix, and d is its diagonal entry",
+    "solution": "u(theta)=u0+z*(p'*u0)/(d+k(theta)-p'*z), z=Kr_rigid\\p",
+    "internal_relative_rotation": "delta(theta)=-(p'*u0)/(d+k(theta)-p'*z)",
+    "force_recovery": "recover the selected beam with its additional end rotation delta; all other beams use the assembled nodal displacement",
+    "coefficient_set": "each coefficient is affine in w=1/(d+k(theta)-p'*z); all coefficients share the same w",
+    "pole_exclusion": "prove d-p'*z>0 numerically with a scale-aware margin and verify the fully released endpoint is SPD; theta>=0 then gives a positive denominator",
+    "parameter_interval": "endpoint coefficient extrema are exact in real arithmetic because each coefficient is affine in monotone w",
+    "segmentation": "union of coefficient boxes over common-w subintervals encloses the coupled path; existing scalar and nested-target bounds apply per subinterval; no sampled extrema are called outer bounds"
+  },
+  "comparators": [
+    "unsegmented independent coefficient box over full theta range",
+    "common-parameter segmented box enclosure with 1,2,4,8,16,32,64 uniform w subintervals; stop when both range endpoints have target tolerance or maximum 64 reached",
+    "direct condensed-system solve and explicit augmented spring-system solve at protocol nodes for mechanical independent checks",
+    "direct fatigue evaluation on the same registered target grid at protocol theta nodes as attained inner references"
+  ],
+  "primary_metrics": [
+    "outer lower/upper range and attained sample inner range of J(theta)",
+    "absolute and relative tightening versus the unsegmented box",
+    "sufficient all-pass, all-fail, or unresolved classification for the complete prescribed parameter interval",
+    "coefficient enclosure and mechanical residual errors",
+    "preparation, structural solve/recovery and fatigue-evaluation costs, separately"
+  ],
+  "tolerances": {
+    "baseline_displacement_relative_norm": 1e-08,
+    "baseline_force_relative_norm": 1e-08,
+    "equilibrium_relative_scaled": 1e-08,
+    "rank_one_vs_direct_relative": 1e-08,
+    "kernel_dense_vs_grouped_relative": 1e-10,
+    "coefficient_enclosure_relative": 1e-09,
+    "coefficient_enclosure_absolute": 1e-20,
+    "target_range_endpoint_gap_relative": 0.001,
+    "target_range_endpoint_gap_absolute": 1e-06,
+    "floating_point_scope": "Real-arithmetic enclosure proof with double-precision numerical checks. The implementation uses round-to-nearest arithmetic."
+  },
+  "validation_order": [
+    "archived baseline extraction and assembly reproduction",
+    "beam rigid modes and spring/condensation energy identities",
+    "single parameter end-to-end smoke case",
+    "all formal parameter/load/kernel combinations and enclosure refinement",
+    "independent audit of final saved results"
+  ],
+  "cost_controls": "one untimed warm-up and five timed structural query batches; common preparation shown separately; dense direct is an implementation comparator, not a claim against optimized sparse methods",
+  "interpretation_rules": [
+    "Report null sensitivity or zero enclosure gain without selecting a new joint to improve results",
+    "The model uses the archived tower geometry.",
+    "This spring is not the archived fixed-root CTJ MIX chord",
+    "Separate physical design-parameter variability from numerical truncation error",
+    "No new fatigue-life calibration or algorithm speedup is promised"
+  ]
+}

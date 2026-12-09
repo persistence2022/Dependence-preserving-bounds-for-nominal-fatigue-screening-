@@ -1,0 +1,113 @@
+[
+  {
+    "implementation": "python",
+    "raw_timing_file": "matched_python_timing.csv",
+    "raw_timing_sha256": "4fa3207ce3c164d11deb233f8de1ef23e2670052c6ecc0741eee70dff47a66bd",
+    "timed_repetitions_per_case": 3,
+    "rows": 504,
+    "method_order": "cyclic",
+    "warmup": "one complete untimed evaluation per scenario, segment budget and method",
+    "scope": "Coefficient evaluation, derivative certification and fatigue propagation; independent checks excluded",
+    "thread_limit": 1,
+    "runtime": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "numpy": "2.3.5",
+    "build_seconds": 0.16097680001985282,
+    "pruning_seconds": 13.537707500043325,
+    "total_seconds": 231.17676890001167,
+    "computational_source_hashes": {
+      "run_matched_benchmark.py": "96713b33b62cb48f9ea3f6a04f36921c470fe2673e7d438e435c01488bef43b0",
+      "tower_core.py": "917a0c9fa54d2dbcf54087b29cf2c1dea075c064919d054c05922eb3bfad4427",
+      "tower_family.py": "1dfacccc28e64da8dfdfe53e60bb1b8a6797d3ea519953187cc091b1c134abb0",
+      "inputs\\baseline_local_forces.csv": "312fb456219d578794574fe4f280ea26d05a3e0a297255a0d9a2be4ac8aaea49",
+      "inputs\\baseline_unit_compliance.csv": "57c983a9e8597bd4d0f8ced4fddbc7c6f3be455259930aa04f282ce908b9112a",
+      "inputs\\baseline_unit_displacements.csv": "2610639c96a67aa47109df137e0666c58d0024e38fc4018f932c8a9b7b4527cc",
+      "inputs\\members.csv": "f0a53fa264f5df4fb0cd6e69a367f08ddc51df7ee1fc290cb38a3287feec9b65",
+      "inputs\\model_parameters.json": "58061423215dfe024d312eec2b9bcca4312d012e46e66d25a4d012c93e45a512",
+      "inputs\\nodes.csv": "945346366c86ba7ac5312adb068d9273cadb68846edc3fe77adb01704e2c6028",
+      "inputs\\spectra_bins.csv": "9a87a43650a5445ae558a80f6736788f3ac0f3c1538a3ebe8bcdabd3e7e1bb62"
+    },
+    "numerical_design": {
+      "domain": [
+        0.1,
+        10.0
+      ],
+      "loads": [
+        1.0,
+        1.075,
+        1.08
+      ],
+      "kernels": [
+        "range_only",
+        "inherited_mean"
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "methods": [
+        "endpoint_estimate",
+        "taylor_certified",
+        "derivative_endpoint_certified",
+        "hybrid"
+      ],
+      "timed_repeats": 3,
+      "threshold": 0.8
+    }
+  },
+  {
+    "implementation": "matlab",
+    "raw_timing_file": "matched_matlab_timing.csv",
+    "raw_timing_sha256": "9f6b50ad548d88ccd7f411945b84cbcd1e75a06393d343aeb9f7982e5654507f",
+    "timed_repetitions_per_case": 3,
+    "rows": 504,
+    "method_order": "cyclic",
+    "warmup": "one complete untimed evaluation per scenario, segment budget and method",
+    "scope": "Coefficient evaluation, derivative certification and fatigue propagation; independent checks excluded",
+    "thread_limit": 1,
+    "runtime": "24.2.0.2712019 (R2024b)",
+    "platform": "PCWIN64",
+    "release": "2024b",
+    "build_seconds": 1.5430499,
+    "pruning_seconds": 53.3718259,
+    "total_seconds": 1011.2061076,
+    "source_sha256": "c96c28e343f929be52061a7a87f9a606780412d5d74ed4cafef29cd8f0b09f8f",
+    "numerical_design": {
+      "domain": [
+        0.1,
+        10.0
+      ],
+      "loads": [
+        1.0,
+        1.075,
+        1.08
+      ],
+      "kernels": [
+        "range_only",
+        "inherited_mean"
+      ],
+      "segments": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "methods": [
+        "endpoint_estimate",
+        "taylor_certified",
+        "derivative_endpoint_certified",
+        "hybrid"
+      ],
+      "timed_repeats": 3,
+      "threshold": 0.8
+    }
+  }
+]

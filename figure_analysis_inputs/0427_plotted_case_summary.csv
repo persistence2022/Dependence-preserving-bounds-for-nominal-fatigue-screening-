@@ -1,0 +1,5 @@
+﻿CaseID,Label,BaselineMax,FyMaxReduction_pct,Tensile470MaxReduction_pct,Below345,Below470,CounterexampleIdentityChanges,PointThresholdChanges
+D17_section_legacy,Legacy,0.5870893953386433,0.085652419784632,0.8027404849231146,56,56,0,0
+D17_section_plate_all_conditional,Plate all,0.5542784687561353,0.08493920570405988,0.7952664317278368,60,60,0,0
+D17_section_plate_to_leg,Plate leg,0.5903567669675944,0.08577646846439357,0.8033476836881603,56,56,0,0
+D17_section_rigid,Rigid,0.6112889227530892,0.08645415062825679,0.8092710249401169,60,60,0,0

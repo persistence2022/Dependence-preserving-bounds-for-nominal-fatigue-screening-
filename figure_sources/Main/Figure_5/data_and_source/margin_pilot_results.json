@@ -1,0 +1,115 @@
+{
+  "protocol": "DIRECTION-PILOT-configuration",
+  "started_utc": "2026-10-13T11:26:31.482402+00:00",
+  "finished_utc": "2026-10-13T11:26:51.529771+00:00",
+  "elapsed_seconds": 20.047857400029898,
+  "actual_python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "matlab_executed": false,
+  "new_structural_solves": 0,
+  "source_rows": 912,
+  "grid_rows": 164,
+  "max_baseline_relative_error": 1.6066162834027447e-14,
+  "all_checks_passed": true,
+  "cases": [
+    {
+      "CaseID": "D17_section_legacy",
+      "archived_signed_max": 0.587089395338646,
+      "upper_at_zero": 0.5870966489522181,
+      "conditional_epsilon_limit": 0.08092598018515673,
+      "root_status": "crossing_bracketed",
+      "finite_domain_epsilon_limit": 3.169444316999778,
+      "baseline_relative_error": 1.214218386911974e-14,
+      "root_bracket": [
+        0.08092598018492936,
+        0.0809259801853841
+      ],
+      "upper_at_root": 0.8000000000004066,
+      "controlling_member_at_zero": 148,
+      "controlling_member_at_root": 148
+    },
+    {
+      "CaseID": "D17_section_plate_all_conditional",
+      "archived_signed_max": 0.554278468756135,
+      "upper_at_zero": 0.5542863657993977,
+      "conditional_epsilon_limit": 0.096464384350611,
+      "root_status": "crossing_bracketed",
+      "finite_domain_epsilon_limit": 3.1725454521183645,
+      "baseline_relative_error": 1.2330093551557712e-14,
+      "root_bracket": [
+        0.09646438435038363,
+        0.09646438435083837
+      ],
+      "upper_at_root": 0.7999999999998235,
+      "controlling_member_at_zero": 33,
+      "controlling_member_at_root": 33
+    },
+    {
+      "CaseID": "D17_section_plate_to_leg",
+      "archived_signed_max": 0.590356766967595,
+      "upper_at_zero": 0.5972943957332355,
+      "conditional_epsilon_limit": 0.07629864399291364,
+      "root_status": "crossing_bracketed",
+      "finite_domain_epsilon_limit": 3.1696504758482913,
+      "baseline_relative_error": 1.6066162834027447e-14,
+      "root_bracket": [
+        0.07629864399268627,
+        0.07629864399314101
+      ],
+      "upper_at_root": 0.8000000000003491,
+      "controlling_member_at_zero": 45,
+      "controlling_member_at_root": 45
+    },
+    {
+      "CaseID": "D17_section_rigid",
+      "archived_signed_max": 0.611288922753092,
+      "upper_at_zero": 0.6114795348766373,
+      "conditional_epsilon_limit": 0.06998410817709555,
+      "root_status": "crossing_bracketed",
+      "finite_domain_epsilon_limit": 3.173335866026978,
+      "baseline_relative_error": 1.3652119709557914e-14,
+      "root_bracket": [
+        0.06998410817686818,
+        0.06998410817732292
+      ],
+      "upper_at_root": 0.7999999999994428,
+      "controlling_member_at_zero": 142,
+      "controlling_member_at_root": 142
+    }
+  ],
+  "interpretation": "Exploratory screening-margin sensitivity to hypothetical envelope-relative transfer errors, conditional on archived kernel and envelopes; not an actual CTJ error bound or a physical safety margin.",
+  "bindings": [
+    {
+      "path": "Submission Materials/Code and Data/Raw_Data/original_matlab/data/Markov_matrices.xlsx",
+      "sha256": "858fbe41156570d8a87ff7053d6b67ff90ffad8eac4a4f69519b6549480bfd13"
+    },
+    {
+      "path": "Submission Materials/Code and Data/expected_target/global_coverage/all_four_step_decomposition.csv",
+      "sha256": "27a7f7250059950b129c5e80da4951dd4db902d5bd736ee6f5258f8d523303b3"
+    },
+    {
+      "path": "error_budget_analysis/03_pilot/pilot_protocol.json",
+      "sha256": "aaa19672b4a88380865cf951c471e0a34532bb9b4f50270e6dbc4100d9c7587a"
+    },
+    {
+      "path": "error_budget_analysis/03_pilot/run_margin_pilot.py",
+      "sha256": "11c79c73768c6860a8d28d14fd36532609cf354825754543ee043a0b6b36e686"
+    },
+    {
+      "path": "Submission Materials/Code and Data/assembled_model/beam_model/reference/formal_continuous/04_results/formal/D17_section_legacy/attempt_20260920_034211_904/member_summary.csv",
+      "sha256": "915355d0905a9b7f5857a2bd4b27f47d8b7ce421057b257e96c0be8342f0fc8c"
+    },
+    {
+      "path": "Submission Materials/Code and Data/assembled_model/beam_model/reference/formal_continuous/04_results/formal/D17_section_plate_all_conditional/attempt_20260920_034219_029/member_summary.csv",
+      "sha256": "9bb01764c3532a16b28e25ef747675d8d5bcfcc7d862592ed1411f9d4abc5c6a"
+    },
+    {
+      "path": "Submission Materials/Code and Data/assembled_model/beam_model/reference/formal_continuous/04_results/formal/D17_section_plate_to_leg/attempt_20260920_034216_413/member_summary.csv",
+      "sha256": "72284229979b244bb899ea81063ae74f7e6aaacf7e8d9ffea5dc1cee651ba2af"
+    },
+    {
+      "path": "Submission Materials/Code and Data/assembled_model/beam_model/reference/formal_continuous/04_results/formal/D17_section_rigid/attempt_20260920_034221_513/member_summary.csv",
+      "sha256": "3266734435b279af18938db5c56e67f8684e52cc872976747ac99a7da0fa7268"
+    }
+  ]
+}

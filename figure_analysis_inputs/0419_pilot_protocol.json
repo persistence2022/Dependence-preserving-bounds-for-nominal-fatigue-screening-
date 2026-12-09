@@ -1,0 +1,20 @@
+{
+  "id": "DIRECTION-PILOT-configuration",
+  "date_local": "2026-10-13 Asia/Shanghai",
+  "timing": "Exploratory transfer-uncertainty analysis specified after review of the existing numerical results.",
+  "question": "How much uniform envelope-relative transfer uncertainty can the supplied nominal tower screening indicator tolerate before its conservative upper bound reaches the inherited threshold?",
+  "assumption": "For every covered material point, direction and channel, absolute perturbation in a is at most epsilon times the archived envelope C. The set is a prescribed transfer-uncertainty scenario.",
+  "upper_bound": "U(epsilon)=max_element sum_channel max(D((1+epsilon)C),D(-(1+epsilon)C)) under the original channel-marginal kernel and spectra. The outer bound relaxes spatial and channel dependence.",
+  "primary_threshold": 0.8,
+  "threshold_provenance": "Inherited nominal screening threshold from lt_default_config.m.",
+  "grid": "epsilon=0:0.005:0.20; compare named values 0, 0.01, 0.02, 0.05, 0.10, 0.20",
+  "root_search": "Monotone bisection on [0, min(0.50,0.99*finite_domain_limit)], 40 iterations; report root absent within declared bracket rather than extrapolate",
+  "acceptance": [
+    "epsilon=0 reproduces every archived original-spectrum JPlusMinus within scaled relative tolerance 2e-12",
+    "U is nondecreasing at all grid points within floating-point tolerance",
+    "No finite value assigned when any included positive-count bin has nonpositive denominator",
+    "Evaluation uses the supplied transfer coefficients."
+  ],
+  "actual_code_target": "MATLAB R2024b compatible primary source; independent Python implementation executable in available runtime",
+  "interpretation": "A crossing identifies the envelope dilation at which the sufficient nominal-pass bound reaches the prescribed threshold."
+}

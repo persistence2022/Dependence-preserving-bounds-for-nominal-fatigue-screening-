@@ -1,0 +1,95 @@
+{
+  "version": "fatigue_analysis",
+  "random_seed": 20261013,
+  "target_matlab": "R2024b",
+  "actual_primary_runtime": "Python 3.12 / NumPy; MATLAB execution recorded separately",
+  "threshold": 0.8,
+  "threshold_meaning": "Prescribed nominal fatigue-index threshold",
+  "fatigue_parameters": {
+    "S_corr_MPa": 345,
+    "beta_base": 1.265,
+    "source_status": "Inherited clipped tensile-mean correction scenario",
+    "thickness_reference_mm": 25.0,
+    "thickness_exponent": 0.25,
+    "sn_classes": {
+      "1": {
+        "log10_a1": 11.855,
+        "log10_a2": 15.091
+      },
+      "other": {
+        "log10_a1": 11.261,
+        "log10_a2": 14.101
+      }
+    },
+    "source": "Submission Materials/Code and Data/02_code/global_coverage/gc_member.m and inherited kernel",
+    "units": "a: MPa/(N mm); m,R: N mm; S_corr: MPa; thickness: mm; D: dimensionless nominal index"
+  },
+  "archived_analysis": {
+    "classification": "Exploratory reanalysis of already inspected records",
+    "independent_unit": "Structural release/geometry family and local parent assembly; rows, amplitudes and spectra are not independent experiments",
+    "bootstrap_p_values": false
+  },
+  "controlled_benchmark": {
+    "classification": "The original eight frozen families are used for regression checks. Four additional families were generated after the protocol was specified and were retained unchanged after evaluation.",
+    "families": 8,
+    "development_families": [],
+    "evaluation_families": [],
+    "dimension": 36,
+    "output_points": 8,
+    "channels": 2,
+    "rho_values": [
+      0.01,
+      0.03,
+      0.06,
+      0.1,
+      0.2,
+      0.35
+    ],
+    "load_scale_values": [
+      0.8,
+      1.0,
+      1.2
+    ],
+    "maximum_series_order": 6,
+    "numeric_tolerance": 1e-10,
+    "primary_metrics": [
+      "coefficient_interval_violation",
+      "fatigue_upper_violation",
+      "fatigue_lower_violation",
+      "wrong_pass_count",
+      "wrong_fail_count",
+      "unresolved_fraction",
+      "direct_reference_error"
+    ],
+    "secondary_metrics": [
+      "interval_width",
+      "series_order",
+      "matrix_vector_products",
+      "wall_seconds_including_preparation_and_fallback"
+    ],
+    "acceptance": "All exact references inside bounds to tolerance; zero wrong classifications. Efficiency claims require lower measured total cost, including construction and fallback. No performance tuning using evaluation families.",
+    "comparators": [
+      "direct full solve",
+      "unbounded first-order Neumann predictor",
+      "certified interval refinement with direct fallback"
+    ],
+    "matched_information": "All methods receive the same K0, E, two loads, output maps, spectra and threshold; bound cost and baseline preprocessing are included.",
+    "fallback": "If neither U<=tau nor L>tau after order 6, solve full system. Upper crossing alone means unresolved.",
+    "nominal_preparation_target": 0.65,
+    "coefficient_absolute_tolerance": 1e-20,
+    "coefficient_relative_tolerance": 1e-10,
+    "new_audit_families": 4,
+    "timing_repeats": 5,
+    "timing_warmups": 1,
+    "roles": {
+      "0-7": "regression_existing",
+      "8-11": "new_numerical_audit"
+    },
+    "timing_scope": "Deployable screening excludes reference solution, coverage audit, trace validation and file writing. Repeated complete method calls rotate deterministic order. Shared model preparation and input import reported separately; complete per-method cost uses identical shared allocation."
+  },
+  "H2_ctj_rule": "A comparison of weak-output and fatigue-target decisions requires separately specified physical tolerances and a consistent interface transfer. The archived endpoint analysis evaluates signed action discrepancies.",
+  "uncertainty": "Deterministic admissible sets and algorithmic errors. Related archived rows remain grouped by their source structure.",
+  "new_audit_seed": 2026101303,
+  "cache_policy": "Identity includes mode, relative input path and SHA256, Python source paths and hashes, exact config content and runtime. Output allowlist is tracked during each run under mode-specific directory. Fresh run record immutable by run-id; cache verification writes a separate event.",
+  "archive_parameter_policy": "Formal archive regression strictly requires inherited material constants; a changed material config is rejected for formal mode, supported by kernel/modules/smoke. Separately labelled exploratory S_corr multipliers 0.8/1/1.2/1.5 and range-only scenarios are computed on fixed archived critical points, not treated as a calibrated uncertainty interval or a new spatial maximum."
+}

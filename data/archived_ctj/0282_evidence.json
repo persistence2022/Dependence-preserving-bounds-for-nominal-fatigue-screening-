@@ -1,0 +1,302 @@
+{
+  "Schema": "ctj_ctj_actions",
+  "ReadOnly": true,
+  "Steps": {
+    "PROBE": {
+      "Port": {
+        "U": [
+          1.058108392271364e-40,
+          -8.288173711096547e-44,
+          -7.61381595835459e-44
+        ],
+        "UR": [
+          -1.0221443905351458e-34,
+          -0.00010000000000000003,
+          3.907000829066485e-34
+        ],
+        "RF": [
+          -9021.40929855405,
+          2.3093745248555537,
+          -95.90710727407539
+        ],
+        "RM": [
+          5215.8375696818575,
+          -65335.87455331442,
+          510.6276229826878
+        ],
+        "COORD": [
+          675.0,
+          -8.288173711096547e-44,
+          -7.61381595835459e-44
+        ],
+        "ConstraintRF": [
+          -9021.40929855405,
+          2.3093745248555537,
+          -95.90710727407539
+        ],
+        "ConstraintRM": [
+          5215.8375696818575,
+          -65335.87455331442,
+          510.6276229826878
+        ],
+        "AppliedSpatialForce_N": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "AppliedSpatialMoment_Nmm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "Core": {
+        "U": [
+          0.002359629388591296,
+          6.155573499169233e-07,
+          -0.019559841964402885
+        ],
+        "UR": [
+          -3.654520942223202e-07,
+          -9.699083362227646e-05,
+          -3.995667245843736e-08
+        ],
+        "RF": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "RM": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "COORD": [
+          475.0023596293886,
+          6.155573499169233e-07,
+          -0.019559841964402885
+        ]
+      },
+      "CoordinateState": {
+        "q_dimensionless": [
+          5.212836891063536e-43,
+          -4.1861370773915545e-46,
+          -3.8053020755183725e-46,
+          -1.6430650323030317e-36,
+          -0.00010000000000000002,
+          -1.345560102951171e-36
+        ],
+        "Q_work_conjugate_Nmm": [
+          -1804281.85971081,
+          461.87490497111077,
+          -19181.421454815078,
+          5215.863092369922,
+          -65335.87455331442,
+          510.366830253375
+        ],
+        "fixed_reference_mm": [
+          675.0,
+          8.410044368656218e-46,
+          -3.2118073178445753e-47
+        ],
+        "current_port_minus_reference_mm": [
+          0.0,
+          -8.372274154783108e-44,
+          -7.610604151036745e-44
+        ],
+        "fixed_reference_wrench_N_Nmm": [
+          -9021.40929855405,
+          2.3093745248555537,
+          -95.90710727407539,
+          5215.8375696818575,
+          -65335.87455331442,
+          510.6276229826878
+        ],
+        "raw_port_wrench_N_Nmm": [
+          -9021.40929855405,
+          2.3093745248555537,
+          -95.90710727407539,
+          5215.8375696818575,
+          -65335.87455331442,
+          510.6276229826878
+        ],
+        "relative_rotation_vector_rad": [
+          -1.6430650323030317e-36,
+          -0.00010000000000000002,
+          -1.345560102951171e-36
+        ],
+        "left_rotation_jacobian": [
+          [
+            0.9999999983333333,
+            6.728074353321268e-37,
+            -4.999999995833335e-05
+          ],
+          [
+            -6.7275266649774416e-37,
+            1.0,
+            8.2155494146861e-37
+          ],
+          [
+            4.999999995833335e-05,
+            -8.215100894652007e-37,
+            0.9999999983333333
+          ]
+        ],
+        "transport_pullback_max_error_Nmm": 0.0,
+        "virtual_power_relative_errors": [
+          2.0352076527503215e-16,
+          0.0
+        ],
+        "definition": "q=[(U_PORT-U_LOCK)/Lref,Log(R_PORT R_LOCK^T)]; Q=[Lref RF_PORT,J_l(theta)^T RM_PORT]. Wrench is also transported to fixed LOCK PORT coordinates, then pulled back with v_O=v_PORT+r cross omega. Construct Q at each state before subtracting LOCK, preserving prestress geometric terms."
+      },
+      "PortFieldPrecision": {
+        "U": [
+          "DOUBLE_PRECISION"
+        ],
+        "UR": [
+          "DOUBLE_PRECISION"
+        ],
+        "RF": [
+          "DOUBLE_PRECISION"
+        ],
+        "RM": [
+          "DOUBLE_PRECISION"
+        ],
+        "COORD": [
+          "DOUBLE_PRECISION"
+        ]
+      },
+      "FrameCount": 8,
+      "FinalTime": 1.0,
+      "RequestedTime": 1.0,
+      "Equilibrium": {
+        "Force_N": [
+          1.4345660019898787e-06,
+          -8.316014543652273e-12,
+          2.241051788587356e-10
+        ],
+        "MomentAboutGlobalOrigin_Nmm": [
+          2.3864170543674845e-05,
+          0.00017189808215789526,
+          1.11504050437361e-09
+        ],
+        "ForceRelative": 5.175534674682333e-11,
+        "MomentRelative": 2.2769807484257112e-10
+      },
+      "BoltAxialElementValues_N": {
+        "8898": [
+          281389.32552029454
+        ],
+        "8899": [
+          281389.36646747886
+        ],
+        "8900": [
+          289647.4069892482
+        ],
+        "8901": [
+          289647.42561925435
+        ],
+        "8902": [
+          275040.7940591388
+        ],
+        "8903": [
+          275040.7635045531
+        ],
+        "8904": [
+          283488.4416284152
+        ],
+        "8905": [
+          283488.52835712815
+        ]
+      },
+      "MeanBoltForce_N": 282391.50651818886,
+      "ContactSummary": {
+        "COPEN    CHEEK_M_IN/CENTER_M": {
+          "Count": 1761,
+          "Undefined": 407,
+          "StateCounts": {}
+        },
+        "COPEN    CHEEK_P_IN/CENTER_P": {
+          "Count": 1761,
+          "Undefined": 395,
+          "StateCounts": {}
+        },
+        "CPRESS   CHEEK_M_IN/CENTER_M": {
+          "Count": 3430,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CPRESS   CHEEK_P_IN/CENTER_P": {
+          "Count": 3426,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSHEAR1  CHEEK_M_IN/CENTER_M": {
+          "Count": 3430,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSHEAR1  CHEEK_P_IN/CENTER_P": {
+          "Count": 3426,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSHEAR2  CHEEK_M_IN/CENTER_M": {
+          "Count": 3430,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSHEAR2  CHEEK_P_IN/CENTER_P": {
+          "Count": 3426,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSLIP1   CHEEK_M_IN/CENTER_M": {
+          "Count": 1761,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSLIP1   CHEEK_P_IN/CENTER_P": {
+          "Count": 1761,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSLIP2   CHEEK_M_IN/CENTER_M": {
+          "Count": 1761,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSLIP2   CHEEK_P_IN/CENTER_P": {
+          "Count": 1761,
+          "Undefined": 0,
+          "StateCounts": {}
+        },
+        "CSTATUS  CHEEK_M_IN/CENTER_M": {
+          "Count": 3430,
+          "Undefined": 2683,
+          "StateCounts": {
+            "[2.0]": 682,
+            "[1.0]": 65
+          }
+        },
+        "CSTATUS  CHEEK_P_IN/CENTER_P": {
+          "Count": 3426,
+          "Undefined": 2664,
+          "StateCounts": {
+            "[2.0]": 695,
+            "[1.0]": 67
+          }
+        }
+      },
+      "ContactRaw": "probe_contact.csv.gz",
+      "Energy": {
+        "ALLFD": 0.0,
+        "ALLSD": 0.0,
+        "ALLSE": 54993.09765625,
+        "ALLWK": 3.048196315765381
+      }
+    }
+  },
+  "Scope": "All six PORT coordinates prescribed; finite column for raw fixed-global action and work-conjugate action, same full-output LOCK2.",
+  "ExtractionComplete": true
+}

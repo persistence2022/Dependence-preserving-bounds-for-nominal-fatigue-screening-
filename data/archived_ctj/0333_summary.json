@@ -1,0 +1,941 @@
+{
+  "CreatedUTC": "2026-09-26T08:11:19.124012+00:00",
+  "CampaignSHA256": "ebb660be41915744c1b1d4ef2f0964ffb2c61407721873f8bb09671077d548ad",
+  "CompletedWithEvidence": 34,
+  "Pending": [],
+  "Failed": [],
+  "Passed": true,
+  "TimeRefinementChecks": [
+    {
+      "Coarse": "CTJ_A24_MIX_p100",
+      "Fine": "CTJ_A24_MIX_p100_dt100",
+      "RelativeEndpointQcoordinateDifference": 1.1083395454405246e-09,
+      "RelativePhysicalActionIncrementDifference": 5.190641089958116e-11,
+      "RelativeGeneralizedActionIncrementDifference": 5.190794723309145e-11,
+      "Threshold": 0.005,
+      "Passed": true,
+      "Scope": "Endpoint temporal discretization only, not equality of every friction/contact path state."
+    },
+    {
+      "Coarse": "CTJ_A24_MIX_p100_dt100",
+      "Fine": "CTJ_A24_MIX_p100_dt050",
+      "RelativeEndpointQcoordinateDifference": 8.516989795531911e-10,
+      "RelativePhysicalActionIncrementDifference": 3.316165012206364e-11,
+      "RelativeGeneralizedActionIncrementDifference": 3.316272620440769e-11,
+      "Threshold": 0.005,
+      "Passed": true,
+      "Scope": "Endpoint temporal discretization only, not equality of every friction/contact path state."
+    }
+  ],
+  "TimeRefinementPassed": true,
+  "AnalysisCodeSHA256": "7678cadb3845d5880b7057c896ff350e3e115ab4b9e96b1684697a3853e00c89",
+  "Rows": [
+    {
+      "CaseID": "CTJ_A24_C1_p100",
+      "Mode": "column",
+      "SolverSeconds": 34.0087570999749,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.2013865190952736e-10,
+      "ActualWeakRotation_rad": 1.1558371809259767e-37,
+      "DeltaPortWeakMoment_Nmm": -4.784312291270908,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 4543483.631119453,
+      "MeanBoltForce_N": 281911.42751640285,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C1_m100",
+      "Mode": "column",
+      "SolverSeconds": 42.08455379999941,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.661125110757061e-10,
+      "ActualWeakRotation_rad": -1.211535480465758e-36,
+      "DeltaPortWeakMoment_Nmm": -43.94907880480969,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 4545782.920773884,
+      "MeanBoltForce_N": 282871.2886989948,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C1_p050",
+      "Mode": "column",
+      "SolverSeconds": 34.04518389998702,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 2.5701708042120624e-10,
+      "ActualWeakRotation_rad": 8.611074711004973e-39,
+      "DeltaPortWeakMoment_Nmm": -2.2452520803599327,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 2272018.857073873,
+      "MeanBoltForce_N": 282150.9301763162,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C1_m050",
+      "Mode": "column",
+      "SolverSeconds": 40.14283099997556,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.9447844183016638e-10,
+      "ActualWeakRotation_rad": 2.2895104246823583e-36,
+      "DeltaPortWeakMoment_Nmm": -19.466013183534415,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 2272608.162423143,
+      "MeanBoltForce_N": 282630.85034047987,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C2_p100",
+      "Mode": "column",
+      "SolverSeconds": 38.132146599993575,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 3.8019049200936814e-10,
+      "ActualWeakRotation_rad": -3.190672568481707e-36,
+      "DeltaPortWeakMoment_Nmm": -38.00413451978511,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 805630.3625373482,
+      "MeanBoltForce_N": 282390.7750243342,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C2_m100",
+      "Mode": "column",
+      "SolverSeconds": 38.10778040002333,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 5.585071767993101e-11,
+      "ActualWeakRotation_rad": 6.285237659668079e-38,
+      "DeltaPortWeakMoment_Nmm": 38.303470425068554,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 805630.2534324058,
+      "MeanBoltForce_N": 282390.607678246,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C2_p050",
+      "Mode": "column",
+      "SolverSeconds": 38.061719799996354,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.4818265851765094e-09,
+      "ActualWeakRotation_rad": -1.277329020973124e-39,
+      "DeltaPortWeakMoment_Nmm": -19.193103627771052,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 402814.4352154087,
+      "MeanBoltForce_N": 282390.72178843484,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C2_m050",
+      "Mode": "column",
+      "SolverSeconds": 37.92879150004592,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 5.044661484860412e-10,
+      "ActualWeakRotation_rad": 1.3931796230526513e-39,
+      "DeltaPortWeakMoment_Nmm": 19.153880023925012,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 402814.9127395584,
+      "MeanBoltForce_N": 282390.6341385073,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C3_p100",
+      "Mode": "column",
+      "SolverSeconds": 38.21322470001178,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 7.925390184918913e-09,
+      "ActualWeakRotation_rad": -4.390163464744913e-40,
+      "DeltaPortWeakMoment_Nmm": 21821.958389130043,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 8238.40792419536,
+      "MeanBoltForce_N": 282390.6339660432,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C3_m100",
+      "Mode": "column",
+      "SolverSeconds": 38.016105300048366,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.1635668801955026e-08,
+      "ActualWeakRotation_rad": -6.426465108689587e-36,
+      "DeltaPortWeakMoment_Nmm": -21828.991553636482,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 8241.806876892773,
+      "MeanBoltForce_N": 282390.74809026916,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C3_p050",
+      "Mode": "column",
+      "SolverSeconds": 37.97580370004289,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 6.704361868983281e-08,
+      "ActualWeakRotation_rad": -1.3315719708525916e-40,
+      "DeltaPortWeakMoment_Nmm": 10910.97270859155,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 4118.926840465025,
+      "MeanBoltForce_N": 282390.6565173683,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C3_m050",
+      "Mode": "column",
+      "SolverSeconds": 38.038156200025696,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 3.776654209179865e-08,
+      "ActualWeakRotation_rad": -2.9824934433644406e-36,
+      "DeltaPortWeakMoment_Nmm": -10912.041675141967,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 4119.551852135665,
+      "MeanBoltForce_N": 282390.69063257094,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C4_p100",
+      "Mode": "column",
+      "SolverSeconds": 37.95095690002199,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 6.955426108143284e-09,
+      "ActualWeakRotation_rad": 1.405829434564757e-39,
+      "DeltaPortWeakMoment_Nmm": -102.9547606178212,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 7886.839413407666,
+      "MeanBoltForce_N": 282391.67127921927,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C4_m100",
+      "Mode": "column",
+      "SolverSeconds": 38.07728110003518,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 3.2393054288683415e-08,
+      "ActualWeakRotation_rad": -1.7137751298246626e-37,
+      "DeltaPortWeakMoment_Nmm": 101.20091371231138,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 7887.098827835218,
+      "MeanBoltForce_N": 282389.6907983589,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C4_p050",
+      "Mode": "column",
+      "SolverSeconds": 38.024589300039224,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.098770871504624e-07,
+      "ActualWeakRotation_rad": 7.908887962734875e-40,
+      "DeltaPortWeakMoment_Nmm": -51.47113681662995,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 3943.404356260691,
+      "MeanBoltForce_N": 282391.1714128806,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C4_m050",
+      "Mode": "column",
+      "SolverSeconds": 37.88659319997532,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.1466917381850456e-08,
+      "ActualWeakRotation_rad": -9.676668087015052e-40,
+      "DeltaPortWeakMoment_Nmm": 51.45865134182441,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 3943.378988872718,
+      "MeanBoltForce_N": 282390.1731939586,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C5_p100",
+      "Mode": "column",
+      "SolverSeconds": 38.15711069997633,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.357370733946594e-08,
+      "ActualWeakRotation_rad": 0.00010000000000000002,
+      "DeltaPortWeakMoment_Nmm": 69677.06440624794,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 21827.777919514396,
+      "MeanBoltForce_N": 282389.9849917597,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C5_m100",
+      "Mode": "column",
+      "SolverSeconds": 39.910322900046594,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 8.979005556189389e-09,
+      "ActualWeakRotation_rad": -0.00010000000000000002,
+      "DeltaPortWeakMoment_Nmm": -69703.71668745493,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 21836.759393994304,
+      "MeanBoltForce_N": 282391.50651818886,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C5_p050",
+      "Mode": "column",
+      "SolverSeconds": 38.06770360004157,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.2770424060618848e-08,
+      "ActualWeakRotation_rad": 4.9999999999999996e-05,
+      "DeltaPortWeakMoment_Nmm": 34838.49127081573,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 10911.955213142754,
+      "MeanBoltForce_N": 282390.3413157529,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C5_m050",
+      "Mode": "column",
+      "SolverSeconds": 38.02532400004566,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.4291851665687096e-08,
+      "ActualWeakRotation_rad": -4.9999999999999996e-05,
+      "DeltaPortWeakMoment_Nmm": -34849.37375637718,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 10915.842616556603,
+      "MeanBoltForce_N": 282391.07916046947,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C6_p100",
+      "Mode": "column",
+      "SolverSeconds": 39.95811190002132,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 3.630759215008194e-10,
+      "ActualWeakRotation_rad": 1.5866922872639713e-36,
+      "DeltaPortWeakMoment_Nmm": 3.942350963960962,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 1726234.430494106,
+      "MeanBoltForce_N": 282390.94848660904,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C6_m100",
+      "Mode": "column",
+      "SolverSeconds": 37.955770100001246,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 4.1780358434587435e-10,
+      "ActualWeakRotation_rad": -3.350348555747724e-36,
+      "DeltaPortWeakMoment_Nmm": -11.912392680923404,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 1726232.2732612258,
+      "MeanBoltForce_N": 282390.50320328964,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C6_p050",
+      "Mode": "column",
+      "SolverSeconds": 39.92392860003747,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 6.474250620557852e-10,
+      "ActualWeakRotation_rad": 9.351014581741053e-37,
+      "DeltaPortWeakMoment_Nmm": 4.455773683470397,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 863116.1673812433,
+      "MeanBoltForce_N": 282390.782370566,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_C6_m050",
+      "Mode": "column",
+      "SolverSeconds": 37.96714919997612,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 5.648835218696391e-10,
+      "ActualWeakRotation_rad": -9.316725268678623e-40,
+      "DeltaPortWeakMoment_Nmm": -6.128154978579005,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 863115.2112233196,
+      "MeanBoltForce_N": 282390.5868937381,
+      "NodesDouble": true
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_p025",
+      "Mode": "mixed",
+      "SolverSeconds": 46.00780069996836,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.1942231169049574e-07,
+      "ActualWeakRotation_rad": 2.5000000000000035e-05,
+      "DeltaPortWeakMoment_Nmm": 2967.212772430461,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.5324513856,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_m025",
+      "Mode": "mixed",
+      "SolverSeconds": 46.01280060003046,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.1942300984895706e-07,
+      "ActualWeakRotation_rad": -2.500000000000002e-05,
+      "DeltaPortWeakMoment_Nmm": -2967.2288781969855,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.8123346349,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_p050",
+      "Mode": "mixed",
+      "SolverSeconds": 45.97572960000252,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 5.97210326036902e-08,
+      "ActualWeakRotation_rad": 5.0000000000000314e-05,
+      "DeltaPortWeakMoment_Nmm": 5934.409401662473,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.3935354765,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_m050",
+      "Mode": "mixed",
+      "SolverSeconds": 46.0904307999881,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 5.972329281211718e-08,
+      "ActualWeakRotation_rad": -5.0000000000000246e-05,
+      "DeltaPortWeakMoment_Nmm": -5934.473824559549,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.953301914,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_p100",
+      "Mode": "mixed",
+      "SolverSeconds": 46.06040740001481,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 2.987967667905391e-08,
+      "ActualWeakRotation_rad": 0.00010000000000000221,
+      "DeltaPortWeakMoment_Nmm": 11868.754080565359,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.11775525816,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_m100",
+      "Mode": "mixed",
+      "SolverSeconds": 46.02720790001331,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 2.988337723137307e-08,
+      "ActualWeakRotation_rad": -0.00010000000000000144,
+      "DeltaPortWeakMoment_Nmm": -11868.98061739742,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282391.237065496,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_p200",
+      "Mode": "mixed",
+      "SolverSeconds": 48.02998230000958,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.497560414689009e-08,
+      "ActualWeakRotation_rad": 0.00020000000000001345,
+      "DeltaPortWeakMoment_Nmm": 23737.275142038976,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282389.57431517704,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_m200",
+      "Mode": "mixed",
+      "SolverSeconds": 46.06519250001293,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 1.4989567017131895e-08,
+      "ActualWeakRotation_rad": -0.00020000000000001456,
+      "DeltaPortWeakMoment_Nmm": -23738.154795110968,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282391.8125767284,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_p100_dt100",
+      "Mode": "mixed_time_refinement",
+      "SolverSeconds": 52.143367400043644,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 2.988016572968682e-08,
+      "ActualWeakRotation_rad": 0.00010000000000000228,
+      "DeltaPortWeakMoment_Nmm": 11868.754079949294,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.1177460405,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    },
+    {
+      "CaseID": "CTJ_A24_MIX_p100_dt050",
+      "Mode": "mixed_time_refinement",
+      "SolverSeconds": 76.01316049997695,
+      "Passed": true,
+      "RequestedControlPassed": true,
+      "IncrementBalanceRelative": 2.987916729367276e-08,
+      "ActualWeakRotation_rad": 0.0001000000000000022,
+      "DeltaPortWeakMoment_Nmm": 11868.754079555707,
+      "ComplementaryPhysicalActionResidualNorm_Nmm": 0.0,
+      "MeanBoltForce_N": 282390.1177389463,
+      "NodesDouble": true,
+      "HOLDMaxAbsQ": 7.938367157240736e-15
+    }
+  ],
+  "CentralMatrices": {
+    "050": {
+      "K_P_Nmm": [
+        [
+          45446252148.77847,
+          37488315.01754001,
+          -286870.61563367024,
+          340548.9751650021,
+          214157.16915391388,
+          -15155111.97531596
+        ],
+        [
+          37485671.3026292,
+          4207111449.3829594,
+          -149106.3791305993,
+          -272680.3593197804,
+          -394391.7518230791,
+          -6870530118.314054
+        ],
+        [
+          -280463.7639266502,
+          -163592.2406283862,
+          82381164.92977543,
+          -284448.77944069053,
+          218264414.8438243,
+          66191.08803524342
+        ],
+        [
+          466358.2020643298,
+          -251683.0566602857,
+          -279897.56684879464,
+          78865425.8168279,
+          -1003447.1463695446,
+          303334.55971347576
+        ],
+        [
+          172207.6110317448,
+          -383469.83651696064,
+          218230143.83733514,
+          -1029297.8815845436,
+          696878650.2719291,
+          105839.28662049404
+        ],
+        [
+          -15322205.823447399,
+          -6870420104.85243,
+          63999.59506291395,
+          324879.2490386683,
+          90582.68620019875,
+          15836131578.157024
+        ]
+      ],
+      "S_Q_Nmm": [
+        [
+          45446252148.77847,
+          37488315.01754001,
+          -286870.61563367024,
+          340548.9751650021,
+          214157.16915391388,
+          -15155111.97531596
+        ],
+        [
+          37485671.3026292,
+          4207111449.3829594,
+          -149106.3791305993,
+          -272680.3593197804,
+          -394391.7518230791,
+          -6870530118.314054
+        ],
+        [
+          -280463.7639266502,
+          -163592.2406283862,
+          82381164.92977543,
+          -284448.77944069053,
+          218264414.8438243,
+          66191.08803524342
+        ],
+        [
+          466358.2020643298,
+          -251683.0566602857,
+          -279897.56684879464,
+          78865425.8168279,
+          -1003704.9355142518,
+          305518.06255837623
+        ],
+        [
+          172207.6110317448,
+          -383469.83651696064,
+          218230143.83733514,
+          -1029041.1831943585,
+          696878650.2719291,
+          103280.00408464506
+        ],
+        [
+          -15322205.823447399,
+          -6870420104.85243,
+          63999.59506291395,
+          322695.33095805516,
+          93141.49820983232,
+          15836131578.157024
+        ]
+      ],
+      "ActualCentralSpans": [
+        0.0001,
+        0.0001,
+        0.0001,
+        9.999999999999999e-05,
+        9.999999999999999e-05,
+        9.999999999999999e-05
+      ],
+      "ComplementarySingularValues_Nmm": [
+        45446302445.32353,
+        19022252548.003315,
+        1020940223.9440311,
+        82403653.68227999,
+        78842897.02048226
+      ],
+      "ComplementaryCondition2": 576.415938058659,
+      "ComplementaryRegular": true,
+      "K_P_Schur_Nmm": 118688820.92730582,
+      "SminusK_FirstOrderPrestressDifferenceRelative": 0.00027345312316146155,
+      "PrestressComparisonMeaning": "Leading differential identity only; finite-step/contact effects retained, not forced to zero."
+    },
+    "100": {
+      "K_P_Nmm": [
+        [
+          45446314735.10014,
+          37492249.376218535,
+          -245850.47745378688,
+          354714.08349578263,
+          256205.19923511887,
+          -15200243.07063082
+        ],
+        [
+          37462909.75761422,
+          4207115686.5878434,
+          -151256.57209758004,
+          -273389.8521670491,
+          -396730.04288488097,
+          -6870533205.180616
+        ],
+        [
+          -270804.1749360541,
+          -162709.72264867168,
+          82390500.15237059,
+          -281226.26195777225,
+          218273955.9833547,
+          55915.06631674064
+        ],
+        [
+          472202.00641817425,
+          -251803.06598783316,
+          -274754.499528417,
+          78867206.33336614,
+          -998240.9530843459,
+          298263.9663054442
+        ],
+        [
+          195823.8325676939,
+          -381538.0247242683,
+          218254749.71383265,
+          -1020778.3716506626,
+          696903905.4685143,
+          79273.71822442181
+        ],
+        [
+          -15312905.674038606,
+          -6870428746.083567,
+          53882.54593519036,
+          321335.1289783406,
+          80483.09459973352,
+          15836151705.145615
+        ]
+      ],
+      "S_Q_Nmm": [
+        [
+          45446314735.10014,
+          37492249.376218535,
+          -245850.47745378688,
+          354714.08349578263,
+          256205.19923511887,
+          -15200243.07063082
+        ],
+        [
+          37462909.75761422,
+          4207115686.5878434,
+          -151256.57209758004,
+          -273389.8521670491,
+          -396730.04288488097,
+          -6870533205.180616
+        ],
+        [
+          -270804.1749360541,
+          -162709.72264867168,
+          82390500.15237059,
+          -281226.26195777225,
+          218273955.9833547,
+          55915.06631674064
+        ],
+        [
+          472202.00641817425,
+          -251803.06598783316,
+          -274754.499528417,
+          78867206.33336614,
+          -998500.2893866111,
+          300445.89436316065
+        ],
+        [
+          195823.8325676939,
+          -381538.0247242683,
+          218254749.71383265,
+          -1020521.4787892599,
+          696903905.4685143,
+          76714.81114060042
+        ],
+        [
+          -15312905.674038606,
+          -6870428746.083567,
+          53882.54593519036,
+          319151.6458392578,
+          83041.10120065017,
+          15836151705.145615
+        ]
+      ],
+      "ActualCentralSpans": [
+        0.0002,
+        0.0002,
+        0.0002,
+        0.00020000000000000004,
+        0.00020000000000000004,
+        0.00020000000000000004
+      ],
+      "ComplementarySingularValues_Nmm": [
+        45446365038.95422,
+        19022274310.954033,
+        1020942819.0372258,
+        82412283.81322862,
+        78845381.35261983
+      ],
+      "ComplementaryCondition2": 576.398569698137,
+      "ComplementaryRegular": true,
+      "K_P_Schur_Nmm": 118689099.92620361,
+      "SminusK_FirstOrderPrestressDifferenceRelative": 0.0007637893583764033,
+      "PrestressComparisonMeaning": "Leading differential identity only; finite-step/contact effects retained, not forced to zero."
+    }
+  },
+  "RejectedMatrixColumns": [],
+  "Bindings": [
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C1_p100/20260926T075933_458459Z/derived/evidence.json",
+      "EvidenceSHA256": "e29613012c25dfe3002943c04bf676e9455d37fe8dccbcb96b7dabb5eea4b935",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C1_p100/20260926T075933_458459Z/endpoint_state.json",
+      "RecordSHA256": "f513537c116cd8ca920a13996b264864e475434bddd8894cae489ce8e2ad55db"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C1_m100/20260926T075933_459460Z/derived/evidence.json",
+      "EvidenceSHA256": "4c412281420cacde47ecb1faeb2bc9f7ba9959ab999a66152f29db635dd3547a",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C1_m100/20260926T075933_459460Z/endpoint_state.json",
+      "RecordSHA256": "7c8f625140adcb9e2de47efda3570da1cc103d49fdd03ca7189a078ec83151f8"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C1_p050/20260926T075348_067508Z/derived/evidence.json",
+      "EvidenceSHA256": "bfbf222f1212d9d3a3777d173c2be5bc97aca7261bd1751d621c2625af0432db",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C1_p050/20260926T075348_067508Z/endpoint_state.json",
+      "RecordSHA256": "5639321e84cd77c79e41642a4f4a25ce8bc0587dfc4914727529660caca50cf5"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C1_m050/20260926T080009_706658Z/derived/evidence.json",
+      "EvidenceSHA256": "1e3959cc424dfaa5c605a672a773d6d4868e3fe694ca51ef3db2d448a29d1062",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C1_m050/20260926T080009_706658Z/endpoint_state.json",
+      "RecordSHA256": "ea6c55c1124756b762a9b8bde82ea4cf195c21d2cedd40007dd0a570421ab4f3"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C2_p100/20260926T080017_816312Z/derived/evidence.json",
+      "EvidenceSHA256": "2717e8cfa98a0f225c603f42788e4d458ce1cf133e9a27d3c1889708a91d0c3d",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C2_p100/20260926T080017_816312Z/endpoint_state.json",
+      "RecordSHA256": "fa62092a1c7d0205cfbac4c6e472a31410faa19f6e247ad8b4a8698ac087f269"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C2_m100/20260926T080052_127373Z/derived/evidence.json",
+      "EvidenceSHA256": "c224b948f20286c3a693c4f8c522a4f4e3bfe0142888fc4a2a915c9432541b95",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C2_m100/20260926T080052_127373Z/endpoint_state.json",
+      "RecordSHA256": "68a15396f47a479e18aa7fc062a99ba4cfeb396fdf9b003de3b471558a8b6024"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C2_p050/20260926T075348_067508Z/derived/evidence.json",
+      "EvidenceSHA256": "e5fec5f865fbd90d9014dc9531e6b40415536e8c209e026c5c46a1c79271025f",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C2_p050/20260926T075348_067508Z/endpoint_state.json",
+      "RecordSHA256": "8efa8f584465e04762e756ec35d2ee1bccc5c2977ff5c7c95e7e0611a4a06a19"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C2_m050/20260926T080058_158106Z/derived/evidence.json",
+      "EvidenceSHA256": "6de3a989892cfdbed28fab97df1b1f6ac11fd3f85accc44daefc954a0cda257a",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C2_m050/20260926T080058_158106Z/endpoint_state.json",
+      "RecordSHA256": "8fe768ea225d8b87ff326c1fff168dcf1ad6668f5988bc861fc05f94d8c1fd27"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C3_p100/20260926T080132_401145Z/derived/evidence.json",
+      "EvidenceSHA256": "2f8152b9e311f53759ae5db54c88610fdeec636a6c436fdba61c86a2c2345938",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C3_p100/20260926T080132_401145Z/endpoint_state.json",
+      "RecordSHA256": "7d85b9d75e017d9136dd790e5af4f140920e76c81199ba58602e85660d897400"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C3_m100/20260926T080138_210606Z/derived/evidence.json",
+      "EvidenceSHA256": "a59ccaabdab2674ecbfeb658f7082d7e971f910f2157f12e370e3c7577f9c0ce",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C3_m100/20260926T080138_210606Z/endpoint_state.json",
+      "RecordSHA256": "431a19e88ebb85d5c15b606c83a54b85a376ef0e67e211a4b9ccfeaa0405f85e"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C3_p050/20260926T075424_324659Z/derived/evidence.json",
+      "EvidenceSHA256": "1d59bf7134d0b61dff4a8a57288e3eaa9f8f4c27940188e9def62bcfc5a1e948",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C3_p050/20260926T075424_324659Z/endpoint_state.json",
+      "RecordSHA256": "eee19180ed9987c062ce7ef2bd94c6d3c168d1d34de25b28a2633670def76ef7"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C3_m050/20260926T080212_893469Z/derived/evidence.json",
+      "EvidenceSHA256": "e17dc04bf142b56ec122ec5a6fa66c924e0a9d3ed9380d6ce747430d281a636e",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C3_m050/20260926T080212_893469Z/endpoint_state.json",
+      "RecordSHA256": "171e22738805242f09df87ecb330b2d000c49ae249fbb739b2fdc6136ae9b269"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C4_p100/20260926T080218_439345Z/derived/evidence.json",
+      "EvidenceSHA256": "4991572d548c7e9e8733ae55103f9690746caf108695a80acd4e2b791a1e3206",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C4_p100/20260926T080218_439345Z/endpoint_state.json",
+      "RecordSHA256": "fc75678c3e3d7c19fa04f2f15b7f14294cc9014cb421502c153ecc86103a85fe"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C4_m100/20260926T080253_114913Z/derived/evidence.json",
+      "EvidenceSHA256": "8e25a97595d96e199575618511810da679fe81dee094650626584763251996a3",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C4_m100/20260926T080253_114913Z/endpoint_state.json",
+      "RecordSHA256": "7cd775b3238121c680c9a209917a6d3a9685b6a924753450545dd56f43aff259"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C4_p050/20260926T075428_259130Z/derived/evidence.json",
+      "EvidenceSHA256": "d95c1955617fc3039c5f0e390b3463e57ac9aec72b40c7b2cae19f7297bf7b72",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C4_p050/20260926T075428_259130Z/endpoint_state.json",
+      "RecordSHA256": "1120d1eff315d4d1dc16cf480db346611ea4b37525374aeeeb6b24d98b18df1d"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C4_m050/20260926T080258_656429Z/derived/evidence.json",
+      "EvidenceSHA256": "ed870799ee1737d2381a0ea55eb1cec56506b3446ddcfc3acb7f4c3ecd89a778",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C4_m050/20260926T080258_656429Z/endpoint_state.json",
+      "RecordSHA256": "824aeeac728cc25c373ea6f6103da16fd44645fb28979a9207bf68c4a5f7398b"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C5_p100/20260926T080333_374642Z/derived/evidence.json",
+      "EvidenceSHA256": "6da080c9669596277b47c4ab11f9dfca60950b9c59f0874ac737ae41653d480f",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C5_p100/20260926T080333_374642Z/endpoint_state.json",
+      "RecordSHA256": "063364a392b43a66774c3bc9af31c0e6caeab436a097ee667077a47e6cbd13b4"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C5_m100/20260926T080338_791838Z/derived/evidence.json",
+      "EvidenceSHA256": "f7d9a0de6ccbdff0fffbee482ec5fbbf4af9d1a0147abb22ad43ce13b165512e",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C5_m100/20260926T080338_791838Z/endpoint_state.json",
+      "RecordSHA256": "b58c83633d7e673f900f048326e51d80cb71c6c09c26177dba165b5ad003a696"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C5_p050/20260926T075504_475231Z/derived/evidence.json",
+      "EvidenceSHA256": "f892bec08ca39537bebeb58382349d45137912d96c54b57d1e1c38f9aaca5f11",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C5_p050/20260926T075504_475231Z/endpoint_state.json",
+      "RecordSHA256": "e59e8f2b845b6d065607e7f360302d903f09d40cd839e9ff4767968990afb12f"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C5_m050/20260926T080413_800478Z/derived/evidence.json",
+      "EvidenceSHA256": "6e21458395a9e04eb0a6f494ed525c1163a775bda692c134c946cd69e5309498",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C5_m050/20260926T080413_800478Z/endpoint_state.json",
+      "RecordSHA256": "ce36e1de3ef07f38bbab5b52933431580583a1cc17970fd17e758a3b065af4b2"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C6_p100/20260926T080420_965958Z/derived/evidence.json",
+      "EvidenceSHA256": "9f67967951f60ddbdb9a062aa5c5e3bcd398cbe2bd778795bb624b482e9dd62e",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C6_p100/20260926T080420_965958Z/endpoint_state.json",
+      "RecordSHA256": "a45758f4a0bc8b58989d7060a712ecd3fa805cbdae2643abffc66275c968369b"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C6_m100/20260926T080453_986714Z/derived/evidence.json",
+      "EvidenceSHA256": "4e270c78a7f20e90d3c37e0b3698c8d69b4e4d2064a67ca9ad70b0f9299c6cfc",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C6_m100/20260926T080453_986714Z/endpoint_state.json",
+      "RecordSHA256": "a4856d62717ff8ac20fe9e9b2f8e0efb70c17bac4ae77cf0f84c1f5b83575dba"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C6_p050/20260926T075508_359262Z/derived/evidence.json",
+      "EvidenceSHA256": "9f1f9741c4b7edb7dbcdf75aa3685a5dbe80fbbf5c5224970f4b70a27ae8719e",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C6_p050/20260926T075508_359262Z/endpoint_state.json",
+      "RecordSHA256": "ded6e15cfd8b7934537501ce2948f4aa1fea67ff079c3d57ff3a4ae397ae770f"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_C6_m050/20260926T080503_169064Z/derived/evidence.json",
+      "EvidenceSHA256": "e4f4d500e4e8e466874c658cac42ff2e8973396f3ce9d6847b131a3564a83d05",
+      "RecordPath": "04_results/local_fe/CTJ_A24_C6_m050/20260926T080503_169064Z/endpoint_state.json",
+      "RecordSHA256": "54b9ec60aa396ddfffd5606746dc25921518ddced56414f2ced7427f26fb6c1c"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_p025/20260926T080534_075393Z/derived/evidence.json",
+      "EvidenceSHA256": "aba14b3dd09261dc059c523c67f62ad7a76d2625e1ac36026f54432f9706aefb",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_p025/20260926T080534_075393Z/endpoint_state.json",
+      "RecordSHA256": "5e257027db0466642624aef04753b20e3399c117957f2f0e987eb1f1fc1705e3"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_m025/20260926T080543_276253Z/derived/evidence.json",
+      "EvidenceSHA256": "576ebc2f750294a6cc8f257bd2a05f36529d356a45727af0f460ce227a2c50e1",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_m025/20260926T080543_276253Z/endpoint_state.json",
+      "RecordSHA256": "2b619d69658a0830bad24f316007063b28aa93de056b35aec91945d2c10b32f6"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_p050/20260926T080623_931303Z/derived/evidence.json",
+      "EvidenceSHA256": "58a4b621f2e522a727c8ac97b2a6403676a38a1c544e4d08642ee5c4ad4535e7",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_p050/20260926T080623_931303Z/endpoint_state.json",
+      "RecordSHA256": "927083f307aa37f2ebf4659495eba8b25cad7dd888dd499ba8ecf20ee422b840"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_m050/20260926T080633_112700Z/derived/evidence.json",
+      "EvidenceSHA256": "13ee1df4eff2e7a16cd7aaa14bac800c21e7c2ca028a99f62011f10ce83ebac7",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_m050/20260926T080633_112700Z/endpoint_state.json",
+      "RecordSHA256": "86165e15afb00f20a3cbf9746b772211272093a7e27986184ba45c63abfa2430"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_p100/20260926T080713_762735Z/derived/evidence.json",
+      "EvidenceSHA256": "166814ad8c600da8600c741a3d5df654f55f361a35e33d33311281c03208ee34",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_p100/20260926T080713_762735Z/endpoint_state.json",
+      "RecordSHA256": "6a70771cd5b8413687307277d1b4b900904c6d0e9e5a5101bb2c2bba94c13862"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_m100/20260926T080722_976932Z/derived/evidence.json",
+      "EvidenceSHA256": "ba3f284e895d115ec97ee4c34b977b412e44bfee567b2d195ffb2c4f0db92e88",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_m100/20260926T080722_976932Z/endpoint_state.json",
+      "RecordSHA256": "b68d01e27d52c44e781f56dbd79770622efd8e28c444a6014f1d4a5e68d9aced"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_p200/20260926T080803_681015Z/derived/evidence.json",
+      "EvidenceSHA256": "81bd3d457489de9e80715e262e80f31cd52db6eb5cd1603981ac24eb5131b11d",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_p200/20260926T080803_681015Z/endpoint_state.json",
+      "RecordSHA256": "102bf9083a93a3636023fb7901b91eaf8c2a6643f34fa2e59874a1ed28434db7"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_m200/20260926T080812_737208Z/derived/evidence.json",
+      "EvidenceSHA256": "94681772a2f682517e4107c4c3c172670b9d3a0a5f054e60408728ede066ac20",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_m200/20260926T080812_737208Z/endpoint_state.json",
+      "RecordSHA256": "ea8a186128a92794c4c5ea287fb89ad6513287fabb2a3e39c2eb646826e53e37"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_p100_dt100/20260926T080855_650334Z/derived/evidence.json",
+      "EvidenceSHA256": "3b78ac25a644d1137babfabf6ffd85abffa3e7a54e4cf729249636ebf8696227",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_p100_dt100/20260926T080855_650334Z/endpoint_state.json",
+      "RecordSHA256": "22c9dae792d1bb5c36e9ab070c597b9ef55079a2c6e4e3f4c972f4f9e551380e"
+    },
+    {
+      "EvidencePath": "04_results/local_fe/CTJ_A24_MIX_p100_dt050/20260926T080902_652797Z/derived/evidence.json",
+      "EvidenceSHA256": "d96a5d35febbb9da348ac57d475e2b33e06484be74c184807e2720b95839d89f",
+      "RecordPath": "04_results/local_fe/CTJ_A24_MIX_p100_dt050/20260926T080902_652797Z/endpoint_state.json",
+      "RecordSHA256": "0ea03931038ae8ef6456f5639ad5bb55219cf50b816810179be2b75a04c9c773"
+    }
+  ],
+  "ControlMetadataPrecedence": "Frozen INP and campaign q, then actual q in extracted evidence. Inherited WeakRotationInput_rad is a stale pilot annotation; see metadata_errata_A.json.",
+  "Scope": "Saved-data verification; same known A24 geometry and shared double LOCK2. No independent experimental or full joint-operator validation."
+}

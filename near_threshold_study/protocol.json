@@ -1,0 +1,72 @@
+{
+  "version": "near-threshold-configuration-exploratory",
+  "created_utc": "2026-10-14T19:09:03.799439+00:00",
+  "scientific_question": "At which registered load multipliers does preserving common mechanical parameter dependence change an unresolved one-box screening decision into a sufficient decision?",
+  "model": "unchanged D17 89-node/228-member linear source tower; all 56 ordinary CTJ ports share one stiffness parameter xi",
+  "xi_interval": [
+    0.1,
+    10.0
+  ],
+  "threshold": 0.8,
+  "kernel": "range_only without applied mean correction; unchanged branch-continuous FAT71/FAT45 and thickness parameters",
+  "load_grid": {
+    "start": 1.0,
+    "step": 0.005,
+    "stop": 1.2,
+    "count": 41,
+    "construction": "integer index k=0:40; lambda=1+k/200"
+  },
+  "comparators": [
+    {
+      "name": "one_box",
+      "segments": 1
+    },
+    {
+      "name": "sixty_four_boxes",
+      "segments": 64
+    }
+  ],
+  "common_inputs": "same point/direction grids, source, spectra, unit-load coefficient enclosures, kernel, threshold and floating-point audit tolerances",
+  "subdivision": "64 equal xi subintervals over [0.1,10]; always evaluate all 64; this is fixed-budget comparison, not original stopping rule",
+  "attained_grid": "union of 17 log-spaced xi nodes from the mechanical baseline and all 65 endpoints of 64 equal xi subintervals; duplicate endpoints removed within 1e-12",
+  "nonlinear_load_evaluation": "coefficients scale by positive lambda in the linear model; reevaluate the piecewise nonlinear fatigue functional separately at every lambda; never scale J by an assumed global power",
+  "lossless_pruning": "At every registered lambda compute full-point one-box L_lambda=max_p lower_p and U_p,lambda on all 131328 points. Keep union of points with U_p,lambda >= L_lambda*(1-1e-13) at any lambda. An omitted point has a whole-xi upper value strictly below a retained global lower reference at every registered lambda and cannot control J. Both methods use this same retained union. Record all per-lambda omission margins, union IDs and full point counts.",
+  "primary_outputs": [
+    "41 complete load records with L1,U1,L64,U64,attained min/max, three-state decisions",
+    "decision-transition counts and complete grid locations",
+    "outer-to-attained endpoint gaps",
+    "per-load strict omission margin and selected point count",
+    "separate coefficient/model preparation, nonlinear evaluation and I/O-excluded costs"
+  ],
+  "classification": "all_pass if U<=0.8; all_fail if L>0.8; otherwise unresolved. No numerical tolerance added to decision threshold. Report endpoint distance from threshold and flag absolute distance<=1e-10.",
+  "hypotheses": [
+    {
+      "id": "NT1",
+      "statement": "Subdivision can resolve at least one one-box unresolved registered load.",
+      "support": "At least one unresolved->all_pass/all_fail transition with independently checked outer coverage.",
+      "negation": "No such transition among all 41 fixed loads; retain full negative outcome."
+    },
+    {
+      "id": "NT2",
+      "statement": "Coefficient reuse and union pruning preserve the fixed-grid target and enclosure coverage.",
+      "support": "All registered attained inner values lie within both outer bounds at numerical audit tolerance, full-grid spot checks agree, and independent MATLAB/Python outputs agree.",
+      "negation": "Any meaningful coverage, pruning or cross-language discrepancy triggers repair and rerun before interpretation."
+    }
+  ],
+  "validation_order": [
+    "input hashes and inherited baseline module contracts",
+    "new range-only grouped kernel versus direct bin sum",
+    "smoke endpoints lambda1 and1.2 against frozen the mechanical baseline one-box and64box results",
+    "all41 registered lambda evaluations",
+    "Independent Python and MATLAB numerical and classification comparisons"
+  ],
+  "tolerances": {
+    "target_absolute": 1e-10,
+    "target_relative": 1e-09,
+    "coefficient_absolute": 1e-20,
+    "strict_pruning_factor": 1e-13,
+    "borderline_threshold_distance": 1e-10
+  },
+  "cost_reporting": "Record single-run costs for each implementation and its runtime environment. Preparation and full-grid pruning are shared and reported separately. Both bound methods are evaluated.",
+  "physical_scope": "Nominal indices on a prescribed common-stiffness design interval, evaluated with round-to-nearest arithmetic."
+}

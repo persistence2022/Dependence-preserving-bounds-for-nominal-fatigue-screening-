@@ -1,0 +1,74 @@
+{
+  "version": "ctj-smooth-boundary-1",
+  "purpose": "Independent conservative six-coordinate counterexample and verification of residual-to-state/output prediction; no calibration to CTJ",
+  "amplitudes": [
+    2e-05,
+    4e-05,
+    8e-05,
+    0.00016,
+    0.00032,
+    0.00064
+  ],
+  "signs": [
+    -1,
+    1
+  ],
+  "complementary_indices_matlab": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "retained_index_matlab": 5,
+  "k": 18000000,
+  "B_diagonal": [
+    400000000,
+    700000000,
+    1000000000,
+    1500000000,
+    2000000000
+  ],
+  "c": [
+    0.2,
+    -0.1,
+    0.3,
+    -0.5,
+    0.4
+  ],
+  "d_seed": [
+    10,
+    7,
+    -2,
+    3,
+    5
+  ],
+  "cubic_coefficient": 1000000000000,
+  "quartic_coefficient": 10000000000000000,
+  "d_cases": [
+    "B-orthogonal to c",
+    "parallel to c with matching B-norm"
+  ],
+  "prescribed_candidate": "b=c*a",
+  "exact_relaxed_solution": "b=c*a+d*a^2; Q_a=k*a",
+  "newton_target": "Q_b=0 at fixed a",
+  "solver_relative_residual_tolerance": 1e-12,
+  "solver_max_iterations": 20,
+  "coordinate_rescaling": [
+    0.5,
+    2,
+    1,
+    4,
+    0.25
+  ],
+  "order_assessment": "Adjacent absolute errors at amplitude ratios 2. Report all resolved orders; exclude values below 100*eps times the associated state/force scale.",
+  "pass_conditions": {
+    "exact_solution_relative_force_residual": 1e-12,
+    "newton_state_relative_error": 1e-10,
+    "consistent_metric_relative_invariance": 1e-12,
+    "initial_residual_order_target": 2,
+    "newton_corrected_state_order_target": 4,
+    "order_tolerance_smallest_resolved_three": 0.08
+  },
+  "mechanism_scope": "Known smooth conservative potential. Residual/output separation can exist without friction, contact-state changes, discretization or force-storage error. This does not identify the dominant mechanism in the CTJ model."
+}

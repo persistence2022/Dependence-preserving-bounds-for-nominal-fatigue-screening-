@@ -1,0 +1,320 @@
+{
+  "name": "Unified scientific figure style",
+  "date": "2026-12-04",
+  "status": "Applied plotting specification",
+  "scope": [
+    "Main Figures 1-9",
+    "Supplementary Figures S1-S7",
+    "Graphical abstract"
+  ],
+  "units": "All typographic and stroke dimensions are points at the final displayed size; 72 pt = 1 inch",
+  "classification": "Exact sizes and semantic assignments are project decisions informed by primary sources, not journal-specific mandates",
+  "font": "Times New Roman",
+  "math": "Native editable Office equations in Office masters; italic variables, upright units/functions/descriptive subscripts, bold vectors/matrices",
+  "palette": {
+    "blue": "#0072B2",
+    "vermillion": "#D55E00",
+    "green": "#009E73",
+    "purple": "#CC79A7",
+    "amber": "#E69F00",
+    "sky": "#56B4E9",
+    "yellow": "#F0E442",
+    "black": "#000000"
+  },
+  "neutral_palette": {
+    "text": "#20252B",
+    "reference": "#30343B",
+    "one_box": "#8A949E",
+    "grid": "#D9DEE3",
+    "light": "#EEF0F2",
+    "background": "#FFFFFF"
+  },
+  "font_pt": {
+    "axis_label": 9,
+    "tick_label": 8,
+    "legend": 8,
+    "annotation": 8,
+    "panel_label": 11,
+    "script_minimum": 6.4,
+    "workflow_module": 10,
+    "workflow_detail": 8.5
+  },
+  "stroke_pt": {
+    "data": 1.1,
+    "comparison": 1.1,
+    "interval_boundary": 1.0,
+    "reference": 0.85,
+    "axes": 0.65,
+    "ticks": 0.65,
+    "grid": 0.3,
+    "error_bar": 0.8,
+    "marker_edge": 0.6,
+    "structure_primary": 1.1,
+    "structure_secondary": 0.65,
+    "workflow_arrow": 1.1,
+    "box_boundary": 0.75
+  },
+  "dash_pt": {
+    "solid": [],
+    "dashed": [
+      4,
+      2
+    ],
+    "dash_dot": [
+      4,
+      1.5,
+      1,
+      1.5
+    ],
+    "dotted": [
+      1,
+      1.8
+    ]
+  },
+  "marker_diameter_pt": 3.6,
+  "error_cap_total_pt": 3.0,
+  "fill_white_fraction": 0.88,
+  "layout": {
+    "working_width_mm": 180,
+    "outer_content_margin_mm": 2,
+    "interpanel_clearance_target_mm": [
+      2,
+      3.5
+    ],
+    "legend_key_width_mm": 8,
+    "legend_frame": false,
+    "y_label_rotation_deg": 90,
+    "panel_label": "(a), (b), ...; bold upright; upper-left aligned",
+    "titles": "Keep workflow module names in Figure 1; remove total and panel titles from quantitative multipanel figures",
+    "final_word_insert_width_mm": 163,
+    "source_to_word_scale": 0.9055555555555556
+  },
+  "continuous_map": {
+    "name": "cividis",
+    "lut": "cividis_256.csv",
+    "normalization": "One explicit common normalization for comparable panels; Figure 2(a,b): log10(n+1), shared minimum/maximum and colourbar",
+    "missing_values": "Explicitly masked and identified; do not treat absence as a low value",
+    "diverging_maps": "Not needed for the current figures; reserve an independently justified diverging map for signed fields centred on a meaningful zero",
+    "ordered_refinement_indices_zero_based": [
+      0,
+      51,
+      102,
+      153,
+      204
+    ],
+    "ordered_refinement_note": "Five ordered samples use the first 80% of cividis to avoid a very pale thin line on white; retain explicit 0-4 labels and distinct markers. The full sequential heatmap retains all 256 samples."
+  },
+  "semantic_families": {
+    "tower_channel": {
+      "My": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "Mz": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "square"
+      }
+    },
+    "release": {
+      "Legacy": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "Plate all": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "square"
+      },
+      "Plate leg": {
+        "hex": "#009E73",
+        "line_style": "dash_dot",
+        "marker": "triangle"
+      },
+      "Rigid": {
+        "hex": "#CC79A7",
+        "line_style": "dotted",
+        "marker": "diamond"
+      }
+    },
+    "method": {
+      "Direct": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "First order": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "square"
+      },
+      "Bounded": {
+        "hex": "#009E73",
+        "line_style": "dash_dot",
+        "marker": "triangle"
+      }
+    },
+    "local_update": {
+      "B0": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "B1": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "square"
+      }
+    },
+    "enclosure": {
+      "One box": {
+        "hex": "#8A949E",
+        "line_style": "solid",
+        "marker": "none"
+      },
+      "Refined enclosure": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "none"
+      },
+      "Attained path or extrema": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "circle"
+      }
+    },
+    "decision": {
+      "All pass": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "P"
+      },
+      "All fail": {
+        "hex": "#D55E00",
+        "line_style": "solid",
+        "marker": "F"
+      },
+      "Unresolved": {
+        "hex": "#D9DEE3",
+        "line_style": "solid",
+        "marker": "?"
+      }
+    },
+    "kernel": {
+      "Range only": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "Mean sensitive": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "square"
+      }
+    },
+    "member_class": {
+      "Leg": {
+        "hex": "#009E73",
+        "line_style": "solid",
+        "marker": "triangle"
+      },
+      "Diagonal": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "Crossbar": {
+        "hex": "#D55E00",
+        "line_style": "solid",
+        "marker": "square"
+      }
+    },
+    "spectrum_variant": {
+      "Original": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "Symmetrized": {
+        "hex": "#D55E00",
+        "line_style": "dashed",
+        "marker": "square"
+      },
+      "Zero mean": {
+        "hex": "#009E73",
+        "line_style": "dash_dot",
+        "marker": "triangle"
+      },
+      "Mean reversed": {
+        "hex": "#CC79A7",
+        "line_style": "dotted",
+        "marker": "diamond"
+      }
+    },
+    "derivative": {
+      "Coefficient elasticity": {
+        "hex": "#0072B2",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "S-N contribution": {
+        "hex": "#0072B2",
+        "line_style": "dashed",
+        "marker": "none"
+      },
+      "Mean-correction contribution": {
+        "hex": "#0072B2",
+        "line_style": "dash_dot",
+        "marker": "triangle"
+      }
+    },
+    "refinement_order": {
+      "0": {
+        "hex": "#00224E",
+        "line_style": "solid",
+        "marker": "circle"
+      },
+      "1": {
+        "hex": "#35456C",
+        "line_style": "dashed",
+        "marker": "square"
+      },
+      "2": {
+        "hex": "#666970",
+        "line_style": "dash_dot",
+        "marker": "triangle"
+      },
+      "3": {
+        "hex": "#948E77",
+        "line_style": "dotted",
+        "marker": "diamond"
+      },
+      "4": {
+        "hex": "#C8B866",
+        "line_style": "solid",
+        "marker": "x"
+      }
+    }
+  },
+  "priority_rules": [
+    "One primary semantic variable per colour key within a panel.",
+    "The same family keeps the same colours across figures. Colours may be reused across explicitly labelled unrelated families.",
+    "When two factors coexist, retain colour for the primary family and encode the second by line style, marker fill or shape; state the assignment in a local legend.",
+    "Do not recolour raw photographs or map continuous values to the categorical palette.",
+    "Equal-status comparison curves have equal line widths.",
+    "Use labels and redundant shape and line encodings to distinguish plotted groups.",
+    "Local port My and applied tower My are different quantities; local update panels encode B0/B1 rather than component identity."
+  ],
+  "compound_encodings": {
+    "Figure 4(a)": "Colour = tower channel; solid/dashed = coefficient elasticity/S-N contribution. This overrides the channel line-style default.",
+    "Figure S1(a-f), S2(a,b), S3(a,b)": "Colour = B0/B1; mesh = circle (A24) / square (A20); rotation sign = filled solid (positive) / open dashed (negative). Use a visible legend for each factor.",
+    "Figure S2(d)": "B1/B0 is the plotted ratio, not two coloured series. Use neutral #30343B markers; mesh = circle (A24) / square (A20); rotation sign = filled/open. S3(c) and S3(d) have their own residual-measure and boundary-reduction keys.",
+    "Figure S4(a)": "M1 blue solid; M2 at phase zero vermillion dashed; M2 at phase 180 vermillion dash-dot. The two M2 curves share colour; series-specific styles reveal coincident M1/M2 zero-phase curves without offsets. Legend keys must show all three styles.",
+    "Figure 6(e)": "One-box interval = light-grey #D9DEE3 filled rectangle of height 3.6 pt; its horizontal extent is the numerical interval. Refined interval = 1.10 pt line in kernel colour (range blue, mean-sensitive vermillion). Attained endpoints = open 3.6 pt circles in the same kernel colour. Direct row labels identify kernel and load. The grey rectangle is an interval glyph, not a thick data curve.",
+    "Graphical abstract decision panel": "Colour = decision class. Row labels identify subdivision resolution; borders share the 0.75 pt box role. Do not introduce a second colour or weight key for resolution.",
+    "Figure 7(b)": "Colour = operator family; uncertainty intervals keep the family colour. Do not apply blue to every bound.",
+    "Figures S6(a,b)": "Thickness-dependent yield scenario = blue dashed/open diamond; 470 MPa scenario = vermillion solid/filled circle."
+  }
+}

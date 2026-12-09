@@ -1,0 +1,232 @@
+{
+  "Version": "local_depth",
+  "Design": "Prospectively fixed secondary analysis of previously observed archived endpoints; not unobserved validation data.",
+  "PrimaryPairs": [
+    {
+      "CaseID": "CTJ_A24_B0_p025",
+      "MixedID": "CTJ_A24_MIX_p025",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_m025",
+      "MixedID": "CTJ_A24_MIX_m025",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_p050",
+      "MixedID": "CTJ_A24_MIX_p050",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_m050",
+      "MixedID": "CTJ_A24_MIX_m050",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_p100",
+      "MixedID": "CTJ_A24_MIX_p100",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_m100",
+      "MixedID": "CTJ_A24_MIX_m100",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_p200",
+      "MixedID": "CTJ_A24_MIX_p200",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B0_m200",
+      "MixedID": "CTJ_A24_MIX_m200",
+      "Family": "A24",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_p025",
+      "MixedID": "CTJ_A24_MIX_p025",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_m025",
+      "MixedID": "CTJ_A24_MIX_m025",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_p050",
+      "MixedID": "CTJ_A24_MIX_p050",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_m050",
+      "MixedID": "CTJ_A24_MIX_m050",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_p100",
+      "MixedID": "CTJ_A24_MIX_p100",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_m100",
+      "MixedID": "CTJ_A24_MIX_m100",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_p200",
+      "MixedID": "CTJ_A24_MIX_p200",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A24_B1_m200",
+      "MixedID": "CTJ_A24_MIX_m200",
+      "Family": "A24",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A20MATCH_B0_p100",
+      "MixedID": "CTJ_A20MATCH_MIX_p100",
+      "Family": "A20MATCH",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A20MATCH_B0_m100",
+      "MixedID": "CTJ_A20MATCH_MIX_m100",
+      "Family": "A20MATCH",
+      "Mode": "B0",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A20MATCH_B1_p100",
+      "MixedID": "CTJ_A20MATCH_MIX_p100",
+      "Family": "A20MATCH",
+      "Mode": "B1",
+      "Role": "primary"
+    },
+    {
+      "CaseID": "CTJ_A20MATCH_B1_m100",
+      "MixedID": "CTJ_A20MATCH_MIX_m100",
+      "Family": "A20MATCH",
+      "Mode": "B1",
+      "Role": "primary"
+    }
+  ],
+  "Controls": [
+    {
+      "CaseID": "CTJ_A24_REPLAY_p200",
+      "MixedID": "CTJ_A24_MIX_p200",
+      "Family": "A24",
+      "Mode": "REPLAY",
+      "Role": "control"
+    },
+    {
+      "CaseID": "CTJ_A24_REPLAY_m200",
+      "MixedID": "CTJ_A24_MIX_m200",
+      "Family": "A24",
+      "Mode": "REPLAY",
+      "Role": "control"
+    },
+    {
+      "CaseID": "CTJ_A24_BDIFF_p050",
+      "MixedID": "CTJ_A24_MIX_p050",
+      "Family": "A24",
+      "Mode": "BDIFF",
+      "Role": "control"
+    },
+    {
+      "CaseID": "CTJ_A24_BDIFF_m050",
+      "MixedID": "CTJ_A24_MIX_m050",
+      "Family": "A24",
+      "Mode": "BDIFF",
+      "Role": "control"
+    }
+  ],
+  "PrimaryCount": 20,
+  "NewFESolves": 0,
+  "RetainedIndexOneBased": 5,
+  "ComplementaryIndicesOneBased": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "Lref_mm": 200,
+  "ScaleSensitivityLref_mm": [
+    50,
+    100,
+    200,
+    400,
+    800
+  ],
+  "Definitions": {
+    "e": "q_candidate - q_mixed",
+    "d": "p_candidate - p_mixed",
+    "p": "[200 F_PORT; M_PORT] in N mm, physical current global PORT components",
+    "q": "[U_PORT/200; Log(R R_LOCK^T)] dimensionless, relative LOCK2 coordinates",
+    "eta": "d - K e, observed frozen linearization defect; includes endpoint/path dependence",
+    "z": "K_bb^(-T) K_ab^T",
+    "Schur": "K_aa - K_ab K_bb^(-1) K_ba",
+    "OutputIdentity": "d_a = z^T d_b + Schur*e_a + eta_a - z^T eta_b",
+    "StateIdentity": "e_b = K_bb^(-1) d_b - K_bb^(-1) K_ba e_a - K_bb^(-1) eta_b"
+  },
+  "Matrices": [
+    "central_half",
+    "central_full (A24 only)",
+    "positive_half",
+    "negative_half",
+    "symmetric_central_half (diagnostic only)"
+  ],
+  "AccuracyRules": {
+    "AlgebraicClosureRelativeTolerance": 1e-10,
+    "ScaleInvarianceRelativeTolerance": 1e-10,
+    "MatrixReconstructionTolerance": 1e-10,
+    "ActionAbsoluteFloor_Nmm": 1e-09,
+    "ObservedOutputResolutionFloorRelativeToSchurAction": 1e-06,
+    "StateAbsoluteFloor": 1e-15
+  },
+  "PrimaryNormalization": "D=max(abs(K_S*actual retained coordinate),1e-9 N mm); actual candidate-minus-mixed retained difference separately retained",
+  "Classification": "Frozen projection is descriptively within 10% of observed signed output error only if |error| exceeds max(1e-9,1e-6 D); all continuous discrepancies are reported. This is not a constitutive validation or universal threshold.",
+  "SVD": "Ascending soft/stiff interpretation uses descending singular values. Report U^T d_b, inverse amplification, K_ab V output sensitivity, signed modal products; retain all five modes.",
+  "ScaleRule": "T=diag(200/L,200/L,200/L,1,1,1), q_new=Tq,p_new=T^(-T)p,K_new=T^(-T)KT^(-1). No mixing of retained and complementary coordinates. Report invariant projection and covariant metric, alongside scale-dependent Euclidean norms.",
+  "ControlsMeaning": "Central-full and signed half matrices test frozen-column choice; symmetrization is a diagnostic modification. Replay pairs test the two archived endpoint histories; no whole-path equivalence inferred.",
+  "SmoothControl": "Recompute existing 24-case independent polynomial potential; compare frozen and analytic current-output projection with observed defect. No CTJ constitutive calibration.",
+  "Limits": [
+    "No current Jacobian is inferred from the frozen LOCK2 finite-increment columns.",
+    "The closure identity checks implementation; mechanistic evidence is the magnitude and direction of projections and defects.",
+    "No certified nonlinear bound, physical material law, tower coupling, or unobserved geometry is claimed.",
+    "A20 is joint mesh and assembly sensitivity, not pure mesh convergence."
+  ]
+}
