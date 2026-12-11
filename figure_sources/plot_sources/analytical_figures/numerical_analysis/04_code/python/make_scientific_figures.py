@@ -36,10 +36,10 @@ def f10():
         amplitude_legend(d,p)
     save(d,10,'goal_error_attribution',[base/'attribution_summary.csv',base/'correction_attribution.csv',base/'projection_component_terms.csv',base/'validation.json',ST/'03_local_only/attribution_protocol.json',ST/'03_local_only/run_attribution.py'],
          "Figure S7. Direction and cancellation in the two A20MATCH update reversals. B0/B1 denote frozen/once-corrected responses. (a) B1-to-B0 ratios of residual norm, alignment |cos ψ|, projection magnitude and action-error magnitude. ψ is the angle between residual and goal direction. (b) Signed balance at +100 μrad. (c) Signed balance at −100 μrad. Projection P, coordinate term C and matrix-defect term E_def sum to the observed error, in N mm. |C| < 5 × 10⁻¹² N mm. (d) Cancellation fraction κ, measuring cancellation among those signed terms. Panels (a)–(d) use the central chord. (e) Defect-magnitude ratios and (f) projection-magnitude ratios across four chords. Filled/open markers denote +100/−100 μrad. Equations (S3) and (S14) define the balances.",
-         'Residual norm decreases by about four orders of magnitude; direction and lost cancellation explain the signed balance, conditional on the chord. Defect amplification is inconsistent with these two examples.','H2; competing explanations','Main candidate')
+         'Residual norm decreases by about four orders of magnitude; direction and lost cancellation explain the signed balance, conditional on the chord. Defect amplification is inconsistent with these two examples.','H2; competing explanations','Main manuscript')
     REG[-1]['Panels']=6
 
-def f5_revised():
+def screening_decision_panels():
     allr=read(RES/'benchmark_cases.csv');rr=[r for r in allr if r['Cohort']=='new_numerical_audit'];d=new('Controlled screening on four new numerical families','72 correlated scenarios; separately retained 144-case regression cohort')
     vmax=math.ceil(max(max(float(r['Reference']),float(r['FirstOrderPrediction'])) for r in rr)*2)/2
     p=panel(d,0,'Prediction without a bound can pass wrongly',(0,vmax),(0,vmax),'Direct-reference nominal index','First-order predicted index')
@@ -147,11 +147,11 @@ def f13():
     paths=[base/'elasticity_decomposition.csv',base/'elasticity_baseline.csv']+list(base.glob('*elasticity*.py'))+list(base.glob('*elasticity*.json'))
     save(d,13,'elasticity_mechanism',paths,
          "Figure 4. Damage-elasticity decomposition at the selected point of legacy member 148. (a) Coefficient elasticity E_a (solid) and damage-weighted S–N exponent E_SN (dashed) for the M_y and M_z channels. (b) Mean-correction contribution E_mean = E_a - E_SN = -∂ln D/∂ln S_corr. It vanishes when the means are zero. (c) M_z damage fraction above the knee, f_above, for original and zero means, with E_SN = 5 - 2f_above. (d) Absolute analytical–central-difference discrepancies, maximized over channels and mean variants at each coefficient multiplier. Derivatives use positive damage, admissible correction denominators and steps avoiding S–N branch crossings.",
-         'The competing explanation of dominant mean-stress amplification is not supported at this fixed critical point; S–N branch weighting dominates.','P1; functional mechanism','Main candidate')
+         'The competing explanation of dominant mean-stress amplification is not supported at this fixed critical point; S–N branch weighting dominates.','P1; functional mechanism','Main manuscript')
 
 def main_review():
     REG.clear()
-    for fn in [f2,f3,f4,f5_revised,f6,f7,f8,f10,f11,f12,f13]:fn()
+    for fn in [f2,f3,f4,screening_decision_panels,f6,f7,f8,f10,f11,f12,f13]:fn()
     with (FIG/'figure_registry_quantitative.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=list(REG[0]));w.writeheader();w.writerows(REG)
     print(json.dumps({'quantitative_figures_in_this_program':len(REG),'panels':sum(r['Panels'] for r in REG)},indent=2))

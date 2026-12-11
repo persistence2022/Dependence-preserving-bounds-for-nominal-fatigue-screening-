@@ -283,7 +283,7 @@ def f8():
     legend(d,p['ox']+36,p['oy']+3,[('Cycle weight',C[2]),('Damage weight',C[1],{'dash':[4,2]})],92)
     save(d,8,'kernel_dependencies',[ext/'signed_response.csv',ext/'fixed_point_intervals.csv',ext/'binwise_relaxation.csv',ext/'weighted_range.csv',ext/'results.json',ext/'protocol.json',ext/'run_kernel_mechanism.py'],
          "Figure 3. Shared coefficient dependence and fatigue weighting. (a) Signed channel responses normalized by D(C), with C the channel transfer envelope. (b) Maximum increase in the upper bound when signs vary independently across bins, relative to one shared sign, over 912 related member–release rows for each spectrum construction. (c) Nominal-index bounds for a_selected,c ± εC_c, with evaluation point and channel directions fixed. (d) Cumulative cycle and damage weights versus corrected M_z stress range. The vertical dashed line marks the S–N knee. Panels (a), (c) and (d) use the selected point of legacy member 148 and the inherited mean-sensitive kernel. The coefficient intervals in (c) are prescribed sensitivity sets.",
-         'Preserving a shared sign across bins avoids an unnecessary relaxation; high cycle count and high fatigue contribution need not identify the same bins.','P1; exploratory functional mechanism','Main candidate')
+         'Preserving a shared sign across bins avoids an unnecessary relaxation; high cycle count and high fatigue contribution need not identify the same bins.','P1; exploratory functional mechanism','Main manuscript')
 
 if __name__=='__main__':
     raise SystemExit('Use the supplied reproduce_figures.py entry.')

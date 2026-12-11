@@ -60,8 +60,8 @@ def main():
         with contextlib.redirect_stdout(log):
             if num in ('ENVELOPE','MECHANICAL','DECISIONS'):
                 src=ROOT/'mechanical_figure_sources/mechanical_figures.py'
-                revision=load('mechanical_figure_replay',src);revision.OUT=out
-                getattr(revision,{'ENVELOPE':'envelope_effect','MECHANICAL':'mechanical_results','DECISIONS':'decision_resolution'}[num])()
+                mechanical_module=load('mechanical_figure_replay',src);mechanical_module.OUT=out
+                getattr(mechanical_module,{'ENVELOPE':'envelope_effect','MECHANICAL':'mechanical_results','DECISIONS':'decision_resolution'}[num])()
             elif num=='S4':
                 src=data/'build_figS4.py';text=src.read_text(encoding='utf-8')
                 needle="ROOT=next(p for p in OUT.parents if (p/'scientific_sources').is_dir())"
@@ -102,10 +102,10 @@ def main():
                     mf.ROOT=dest/'portable_input';pilot=mf.ROOT/'error_budget_analysis/03_pilot';pilot.mkdir(parents=True,exist_ok=True)
                     shutil.copy2(data/'margin_pilot_results.json',pilot/'margin_pilot_results.json')
                 direct={'2':'f2','3':'f8','5':'f6','S1':'f7','S5':'f3','S6':'f4'}
-                review={'4':'f13','6':'f10','7':'f5_revised','8':'f11','S3':'f12'}
+                panel_functions={'4':'f13','6':'f10','7':'screening_decision_panels','8':'f11','S3':'f12'}
                 if num in direct:getattr(mf,direct[num])()
                 else:
-                    mr=load('make_scientific_figures',base/'make_scientific_figures.py');mr.read=reader;mr.save=save;getattr(mr,review[num])()
+                    mr=load('make_scientific_figures',base/'make_scientific_figures.py');mr.read=reader;mr.save=save;getattr(mr,panel_functions[num])()
                 src=base/('make_figures.py' if num in direct else 'make_scientific_figures.py')
         renderSVG.drawToFile=original_svg;renderPDF.drawToFile=original_pdf
         shutil.copy2(folder/'caption.txt',dest/'caption.txt')

@@ -7,7 +7,7 @@ P=jsondecode(fileread(fullfile(resultRoot,'port_groups.json')));
 nodes=readmatrix(fullfile(inputRoot,'nodes.csv'));mem=readtable(fullfile(inputRoot,'members.csv'));
 blue=[0,114,178]/255;orange=[213,94,0]/255;green=[0,158,115]/255;ink=[.12,.16,.20];gray=[.68,.71,.73];
 set(groot,'defaultAxesFontName','Times New Roman','defaultTextFontName','Times New Roman','defaultAxesFontSize',10,'defaultTextFontSize',10);
-f=figure('Visible','off','Color','w','Units','inches','Position',[1,1,7.4,5.3]);
+f=figure('Visible','off','Color','w','Units','inches','Position',[1,1,7.4,5.3],'Renderer','painters');
 tl=tiledlayout(f,2,3,'Padding','compact','TileSpacing','compact');
 ax=nexttile(tl);hold(ax,'on');
 xy=[nodes(:,2)+.35*nodes(:,3),nodes(:,4)];xy(:,1)=xy(:,1)/max(abs(xy(:,1)));xy(:,2)=xy(:,2)/max(xy(:,2));
@@ -69,10 +69,21 @@ cax=axes(f,'Position',cbpos,'Color','none');hold(cax,'on');
 vv=linspace(.5935,.6006,129);for j=1:128,patch(cax,[0,1,1,0],vv([j,j,j+1,j+1]),map(j,:),'EdgeColor','none');end
 set(cax,'XLim',[0,1],'YLim',[.5935,.6006],'XTick',[],'YTick',[.594,.597,.600],'YAxisLocation','right','FontName','Times New Roman','FontSize',9,'Box','on','LineWidth',.8);
 ytickformat(cax,'%.3f');
+% Keep outward panel labels and axis titles inside the figure canvas.
+% Insets change only the layout. Font sizes and quantitative values are fixed.
+for ax=findall(f,'Type','axes')'
+ ax.Units='normalized';pp=ax.Position;
+ ax.Position=[.045+.90*pp(1),.045+.90*pp(2),.90*pp(3),.90*pp(4)];
+end
+drawnow;
+set(f,'PaperUnits','inches','PaperPosition',[0,0,7.4,5.3],'PaperSize',[7.4,5.3]);
+% A white vector frame preserves the page canvas in tight vector exports.
+annotation(f,'rectangle',[0,0,1,1],'Color','w','LineWidth',.01,'FaceColor','none');
 savefig(f,fullfile(outputRoot,'Spatial_Stiffness.fig'));
 exportgraphics(f,fullfile(outputRoot,'Spatial_Stiffness.pdf'),'ContentType','vector','BackgroundColor','white');
-print(f,fullfile(outputRoot,'Spatial_Stiffness.svg'),'-dsvg');print(f,fullfile(outputRoot,'Spatial_Stiffness.emf'),'-dmeta');
-exportgraphics(f,fullfile(outputRoot,'Spatial_Stiffness.png'),'Resolution',200);
+print(f,fullfile(outputRoot,'Spatial_Stiffness.svg'),'-dsvg','-painters');
+print(f,fullfile(outputRoot,'Spatial_Stiffness.emf'),'-dmeta','-painters');
+print(f,fullfile(outputRoot,'Spatial_Stiffness.png'),'-dpng','-r200');
 close(f);
 end
 function panel(ax,label)
