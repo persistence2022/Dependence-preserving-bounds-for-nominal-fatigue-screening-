@@ -2,15 +2,36 @@ function report=run_article(mode,scope,outputRoot)
 if nargin<1||isempty(mode),mode='verify';end
 if nargin<2||isempty(scope),scope='all';end
 mode=validatestring(mode,{'verify','modules','smoke','formal'});
-scope=validatestring(scope,{'all','legacy','mechanical','near_threshold','matched_benchmark'});root=fileparts(mfilename('fullpath'));
+scope=validatestring(scope,{'all','legacy','mechanical','near_threshold','matched_benchmark','enhancements','spatial','tower_benchmark','connection_mapping'});root=fileparts(mfilename('fullpath'));
 if nargin<3||isempty(outputRoot)
     stamp=char(datetime('now','TimeZone','UTC','Format','yyyyMMdd_HHmmss_SSS'));
     outputRoot=fullfile(fileparts(root),'calculation_outputs',['article_matlab_' stamp]);
 end
 assert(~isfolder(outputRoot),'Output must be new; retained results are never overwritten.');mkdir(outputRoot);
-prior=path;restorePath=onCleanup(@()path(prior));addpath(root);addpath(fullfile(root,'mechanical_study'));addpath(fullfile(root,'near_threshold_study'));addpath(fullfile(root,'matched_benchmark'));
+prior=path;restorePath=onCleanup(@()path(prior));addpath(root);addpath(fullfile(root,'mechanical_study'));addpath(fullfile(root,'near_threshold_study'));addpath(fullfile(root,'matched_benchmark'));addpath(fullfile(root,'spatial_study'));addpath(fullfile(root,'tower_solver_benchmark'));addpath(fullfile(root,'connection_mapping'));
 report=struct('status','RUNNING','mode',mode,'scope',scope,'matlab_version',version,'release',version('-release'),...
     'computer',computer,'base_license_available',license('test','MATLAB'),'entry_sha256',file_hash([mfilename('fullpath') '.m']));
+report.distribution_manifest=verify_manifest(root,fullfile(root,'provenance','distribution_manifest.csv'));
+if ismember(scope,{'all','enhancements','spatial'})
+    report.spatial_manifest=verify_manifest(fullfile(root,'spatial_study'),fullfile(root,'spatial_study','package_manifest.csv'));
+    if ~strcmp(mode,'verify')
+        sm='smoke';if strcmp(mode,'formal'),sm='formal';end
+        report.spatial=run_spatial_study(fullfile(root,'mechanical_study','inputs'),fullfile(outputRoot,'spatial'),sm);
+        if strcmp(mode,'formal'),plot_spatial_study(fullfile(outputRoot,'spatial'),fullfile(root,'mechanical_study','inputs'),fullfile(outputRoot,'spatial','figures'));end
+    end
+end
+if ismember(scope,{'all','enhancements','tower_benchmark'})
+    report.tower_benchmark_manifest=verify_manifest(fullfile(root,'tower_solver_benchmark'),fullfile(root,'tower_solver_benchmark','package_manifest.csv'));
+    if ~strcmp(mode,'verify')
+        tm='validation';if strcmp(mode,'formal'),tm='all';end
+        report.tower_benchmark=run_tower_solver_benchmark(fullfile(outputRoot,'tower_benchmark'),tm);
+        if strcmp(mode,'formal'),plot_tower_solver_benchmark(fullfile(outputRoot,'tower_benchmark'),fullfile(outputRoot,'tower_benchmark','figures'));end
+    end
+end
+if ismember(scope,{'all','enhancements','connection_mapping'})
+    report.connection_mapping_manifest=verify_manifest(fullfile(root,'connection_mapping'),fullfile(root,'connection_mapping','package_manifest.csv'));
+    if ~strcmp(mode,'verify'),report.connection_mapping=table2struct(run_connection_mapping(fullfile(outputRoot,'connection_mapping')));end
+end
 if ismember(scope,{'all','matched_benchmark'})
     report.matched_benchmark_manifest=verify_manifest(fullfile(root,'matched_benchmark'),fullfile(root,'matched_benchmark','package_manifest.csv'));
     if ~strcmp(mode,'verify')

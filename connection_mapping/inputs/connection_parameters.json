@@ -1,0 +1,28 @@
+{
+  "length_scale_mm": 200.0,
+  "core_x_mm": 475.0,
+  "port_x_mm": 675.0,
+  "root_reference_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "stub_length_mm": 200.0,
+  "diameter_mm": 203.0,
+  "wall_mm": 6.0,
+  "E_MPa": 206000.0,
+  "nu": 0.3,
+  "scope": "Small-increment numerical reference at a fixed central-plate root",
+  "kinematics": "q=[u/length_scale,rotation] and Q=[length_scale*force,moment]",
+  "plate_thicknesses_mm": [
+    14,
+    8,
+    8
+  ],
+  "friction_coefficient": 0.45,
+  "assembly_target_per_bolt_N": 280000.0,
+  "assembly_implementation": "Prescribed bolt eigenstrain followed by a fixed tightening state",
+  "model_geometry": "Rectangular central plate and fork cheeks with a rigid end-section coupling",
+  "root_condition": "Fixed central-plate root, represented by a rigid reference in the two-sided operator",
+  "stub_reference": "Unloaded linear elastic CHS beam. Reference de-embedding is distinct from the prestressed contact tangent."
+}

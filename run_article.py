@@ -19,8 +19,11 @@ def verify_near_threshold():
         p=base/rel;assert p.is_file() and p.stat().st_size==int(r['bytes']) and sha(p)==r['sha256'],r['file']
     return {'status':'PASS','files':len(entries),'manifest_sha256':sha(base/'file_manifest.json')}
 def main():
-    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--mode',choices=['verify','modules','smoke','formal','figures'],default='verify');ap.add_argument('--scope',choices=['all','legacy','mechanical','near_threshold','matched_benchmark'],default='all');ap.add_argument('--output',type=Path)
-    a=ap.parse_args();stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--mode',choices=['verify','modules','smoke','formal','figures'],default='verify');ap.add_argument('--scope',choices=['all','legacy','mechanical','near_threshold','matched_benchmark','enhancements','spatial','tower_benchmark','connection_mapping'],default='all');ap.add_argument('--output',type=Path)
+    a=ap.parse_args()
+    if a.mode!='verify' and a.scope in ['all','enhancements','spatial','tower_benchmark','connection_mapping']:
+        ap.error('Use run_article in MATLAB for this numerical scope. Python --mode verify checks all supplied files. Existing Python numerical scopes are legacy, mechanical, near_threshold and matched_benchmark.')
+    stamp=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
     out=a.output.resolve() if a.output else ROOT.parent/'calculation_outputs'/('article_'+stamp)
     assert not out.exists(),'Output must be new; retained results are never overwritten.';out.mkdir(parents=True)
     events=[];env=os.environ.copy();env['PYTHONDONTWRITEBYTECODE']='1';env['PYTHONIOENCODING']='utf-8'
@@ -29,6 +32,13 @@ def main():
         (out/(label+'.log')).write_text(p.stdout+'\nSTDERR\n'+p.stderr,encoding='utf-8');events.append({'action':label,'exit_code':p.returncode,'log':label+'.log'})
         assert p.returncode==0,label+' failed; inspect '+str(out/(label+'.log'));print(label,'PASS',flush=True)
     report={'status':'RUNNING','mode':a.mode,'scope':a.scope,'python':sys.version,'matlab_executed_by_this_entry':False,'entry_sha256':sha(Path(__file__)),'events':events}
+    distribution=list(csv.DictReader((ROOT/'provenance/distribution_manifest.csv').open(encoding='utf-8-sig')))
+    for row in distribution:
+        rel=Path(row['Path']);assert not rel.is_absolute() and '..' not in rel.parts
+        f=ROOT/rel;assert f.is_file() and f.stat().st_size==int(row['Bytes']) and sha(f)==row['SHA256'],row['Path']
+    report['distribution_verification']={'status':'PASS','files':len(distribution)}
+    for scope,folder in [('spatial','spatial_study'),('tower_benchmark','tower_solver_benchmark'),('connection_mapping','connection_mapping')]:
+        if a.scope in ['all','enhancements',scope]:report[scope+'_input_verification']=verify_mechanical(folder)
     if a.scope in ['all','mechanical']:report['mechanical_input_verification']=verify_mechanical()
     if a.scope in ['all','matched_benchmark']:
         report['matched_benchmark_input_verification']=verify_mechanical('matched_benchmark')
