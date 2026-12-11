@@ -5,7 +5,7 @@ Run run_connection_mapping(output_directory) in MATLAB R2024b. The entry reads t
 The independent Python calculation uses NumPy and runs as
 python connection_mapping/code/analyze_connection.py --output path/to/new_results
 
-The CTJ inputs are finite-increment numerical records for a fixed central-plate root and tightening state. Coordinates are q = [u/200, rotation] and work-conjugate Q = [200 force, moment], with lengths in mm and forces in N. The six-component operator retains its specified port constraints and coupling terms.
+The CTJ inputs are finite-increment numerical records for a fixed central-plate root and tightening state. Coordinates are q = [u/200, logarithmic rotation] and scaled physical actions are Q = [200 force, moment], with lengths in mm and forces in N. The six-component operator retains its specified port constraints and coupling terms.
 
 The stub reference is an unloaded linear elastic B31 PIPE-section model. Optional Abaqus reproduction runs all three meshes and extracts six tip-action responses
 python connection_mapping/code/reproduce_stub.py --abaqus path/to/abaqus --output path/to/new_stub_results

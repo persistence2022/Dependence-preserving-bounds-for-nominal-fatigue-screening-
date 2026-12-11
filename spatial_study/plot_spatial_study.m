@@ -85,6 +85,7 @@ axd.Units='normalized';lgdD.Units='normalized';
 set(f,'PaperUnits','inches','PaperPosition',[0,0,7.4,5.3],'PaperSize',[7.4,5.3]);
 % A white vector frame preserves the page canvas in tight vector exports.
 annotation(f,'rectangle',[0,0,1,1],'Color','w','LineWidth',.01,'FaceColor','none');
+tighten_axis_label_gaps(f);
 savefig(f,fullfile(outputRoot,'Spatial_Stiffness.fig'));
 exportgraphics(f,fullfile(outputRoot,'Spatial_Stiffness.pdf'),'ContentType','vector','BackgroundColor','white');
 print(f,fullfile(outputRoot,'Spatial_Stiffness.svg'),'-dsvg','-painters');
@@ -94,4 +95,18 @@ close(f);
 end
 function panel(ax,label)
 text(ax,-.45,.98,['(' label ')'],'Units','normalized','FontSize',12,'FontWeight','bold','FontName','Times New Roman','VerticalAlignment','bottom','Clipping','off');
+end
+
+function tighten_axis_label_gaps(f)
+% Reduce label-to-tick whitespace without moving ticks or plotted data.
+for ax=findall(f,'Type','axes')'
+ ax.XLim=ax.XLim;ax.YLim=ax.YLim;ax.XTick=ax.XTick;ax.YTick=ax.YTick;
+ if ~isempty(ax.XLabel.String)
+  ax.XLabel.Units='points';p=ax.XLabel.Position;p(2)=p(2)+1.5;ax.XLabel.Position=p;
+ end
+ if ~isempty(ax.YLabel.String)
+  ax.YLabel.Units='points';p=ax.YLabel.Position;p(1)=p(1)+1.5;ax.YLabel.Position=p;
+ end
+end
+drawnow;
 end
