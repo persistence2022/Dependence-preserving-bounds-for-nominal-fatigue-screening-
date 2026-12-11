@@ -44,14 +44,14 @@ A=T(abs(T.Eta1-T.Eta2)<1e-10,:);B=T(abs(T.Eta1-.1)<1e-10,:);
 plot(ax,A.Eta2,A.J,'-','Color',blue,'LineWidth',1.5,'DisplayName','Both zones');
 plot(ax,B.Eta2,B.J,'-','Color',orange,'LineWidth',1.5,'DisplayName','Zone 2 only');
 set(ax,'XScale','log');xlim(ax,[.1,10]);xticks(ax,[.1,1,10]);xlabel(ax,'Stiffness ratio');ylabel(ax,'Nominal fatigue target');
-legend(ax,'Location','southwest','Box','off','FontSize',9);panel(ax,'d');
+legend(ax,'Location','southwest','Box','off','FontSize',9,'FontName','Times New Roman','AutoUpdate','off');panel(ax,'d');
 ax=nexttile(tl);axe=ax;hold(ax,'on');
 for pat=1:2
  pattern="height";col=blue;mark='o';lab='Height';if pat==2,pattern="east_west";col=orange;mark='s';lab='East–west';end
  T=E(E.Pattern==pattern&E.Kernel=="range_only"&E.Load==1,:);
  plot(ax,T.Cells,max(T.MinGap,T.MaxGap),['-' mark],'Color',col,'LineWidth',1.4,'MarkerSize',4,'MarkerFaceColor','w','DisplayName',lab);
 end
-set(ax,'XScale','log','YScale','log');xlabel(ax,'Parameter cells');ylabel(ax,'Maximum endpoint gap');legend(ax,'Location','southwest','Box','off','FontSize',9);panel(ax,'e');
+set(ax,'XScale','log','YScale','log');xlabel(ax,'Parameter cells');ylabel(ax,'Maximum endpoint gap');legend(ax,'Location','southwest','Box','off','FontSize',9,'FontName','Times New Roman','AutoUpdate','off');panel(ax,'e');
 ax=nexttile(tl);hold(ax,'on');A=M(M.Pattern=="east_west"&M.Eta1==.1&M.Eta2==.1,:);B=M(M.Pattern=="east_west"&M.Eta1==.1&M.Eta2==10,:);
 change=B.J-A.J;eligible=find(A.J>.02*max(A.J));neg=eligible(change(eligible)<0);pos=eligible(change(eligible)>0);
 [~,ord]=sort(change(neg),'ascend');neg=neg(ord(1:min(4,numel(ord))));[~,ord]=sort(change(pos),'descend');pos=pos(ord(1:min(4,numel(ord))));
@@ -64,7 +64,9 @@ drawnow;
 % Replace MATLAB's raster colour-bar strip by individually editable polygons.
 cbpos=cb.Position;axlist=findall(f,'Type','axes');apos=cell(numel(axlist),1);for j=1:numel(axlist),apos{j}=axlist(j).Position;end
 delete(cb);for j=1:numel(axlist),set(axlist(j),'Parent',f,'Position',apos{j});end;delete(tl);
-legend(axd,'show','Location','southwest','Box','off','FontSize',9);legend(axe,'show','Location','southwest','Box','off','FontSize',9);
+lgdD=legend(axd,'show','Location','southwest','Box','off','FontSize',9,'FontName','Times New Roman','AutoUpdate','off');
+lgdE=legend(axe,'show','Location','southwest','Box','off','FontSize',9,'FontName','Times New Roman','AutoUpdate','off');
+set([lgdD,lgdE],'ItemTokenSize',[18,12]);
 cax=axes(f,'Position',cbpos,'Color','none');hold(cax,'on');
 vv=linspace(.5935,.6006,129);for j=1:128,patch(cax,[0,1,1,0],vv([j,j,j+1,j+1]),map(j,:),'EdgeColor','none');end
 set(cax,'XLim',[0,1],'YLim',[.5935,.6006],'XTick',[],'YTick',[.594,.597,.600],'YAxisLocation','right','FontName','Times New Roman','FontSize',9,'Box','on','LineWidth',.8);
@@ -76,6 +78,10 @@ for ax=findall(f,'Type','axes')'
  ax.Position=[.045+.90*pp(1),.045+.90*pp(2),.90*pp(3),.90*pp(4)];
 end
 drawnow;
+% The decreasing blue curve leaves a clear lower-left legend region.
+axd.Units='points';lgdD.Units='points';ap=axd.Position;lp=lgdD.Position;
+lgdD.Position=[ap(1)+3,ap(2)+2,lp(3),lp(4)];
+axd.Units='normalized';lgdD.Units='normalized';
 set(f,'PaperUnits','inches','PaperPosition',[0,0,7.4,5.3],'PaperSize',[7.4,5.3]);
 % A white vector frame preserves the page canvas in tight vector exports.
 annotation(f,'rectangle',[0,0,1,1],'Color','w','LineWidth',.01,'FaceColor','none');
@@ -87,5 +93,5 @@ print(f,fullfile(outputRoot,'Spatial_Stiffness.png'),'-dpng','-r200');
 close(f);
 end
 function panel(ax,label)
-text(ax,-.15,1.04,['(' label ')'],'Units','normalized','FontSize',12,'FontWeight','bold','FontName','Times New Roman','VerticalAlignment','bottom','Clipping','off');
+text(ax,-.45,.98,['(' label ')'],'Units','normalized','FontSize',12,'FontWeight','bold','FontName','Times New Roman','VerticalAlignment','bottom','Clipping','off');
 end

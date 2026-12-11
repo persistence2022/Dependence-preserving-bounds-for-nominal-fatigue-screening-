@@ -16,8 +16,8 @@ for k=1:2
  semilogy(ax,orders,width,'--s','Color',blue,'LineWidth',1.2,'MarkerSize',4,'MarkerFaceColor','w');
  set(ax,'YScale','log');xlabel(ax,'Truncation order');ylabel(ax,'Relative discrepancy');
  xlim(ax,[-.2,6.2]);ylim(ax,[1e-10,.1]);yticks(ax,10.^(-9:2:-1));xticks(ax,0:2:6);grid(ax,'on');ax.GridAlpha=.12;ax.YMinorGrid='off';
- text(ax,-.12,1.04,['(' char('a'+k-1) ')'],'Units','normalized','FontWeight','bold','FontSize',11,'VerticalAlignment','bottom','Clipping','off');
- if k==1,legend(ax,{'Observed error','Enclosure width'},'Location','northeast','Box','off','FontSize',9);end
+ text(ax,-.12,1.01,['(' char('a'+k-1) ')'],'Units','normalized','FontWeight','bold','FontSize',11,'VerticalAlignment','bottom','Clipping','off');
+ legend(ax,{'Observed error','Enclosure width'},'Location','northeast','Box','off','FontSize',9,'FontName','Times New Roman','AutoUpdate','off');
 end
 methods=["condensed_direct","augmented_direct","port_exact","port_neumann_bounded"];labels={'Condensed','Augmented','Port exact','Bounded series'};
 med=zeros(4,3);lo=zeros(4,1);hi=lo;
@@ -29,13 +29,15 @@ end
 ax=nexttile(layout);hold(ax,'on');b=bar(ax,1:4,med(:,1),.6,'FaceColor',blue,'EdgeColor','none');
 errorbar(ax,1:4,med(:,1),med(:,1)-lo,hi-med(:,1),'.','Color',[.15,.15,.15],'LineWidth',.85,'CapSize',6);
 set(ax,'XTick',1:4,'XTickLabel',labels,'XTickLabelRotation',20);ylabel(ax,'Solve and bound setup (ms)');
-grid(ax,'on');ax.XGrid='off';ax.GridAlpha=.12;text(ax,-.12,1.04,'(c)','Units','normalized','FontWeight','bold','FontSize',11,'VerticalAlignment','bottom','Clipping','off');
+grid(ax,'on');ax.XGrid='off';ax.GridAlpha=.12;text(ax,-.12,1.01,'(c)','Units','normalized','FontWeight','bold','FontSize',11,'VerticalAlignment','bottom','Clipping','off');
 ax=nexttile(layout);b=bar(ax,1:4,med,'stacked','BarWidth',.6);b(1).FaceColor=blue;b(2).FaceColor=green;b(3).FaceColor=gray;for j=1:3,b(j).EdgeColor='none';end
 set(ax,'XTick',1:4,'XTickLabel',labels,'XTickLabelRotation',20);ylabel(ax,'Complete query (ms)');
-grid(ax,'on');ax.XGrid='off';ax.GridAlpha=.12;text(ax,-.12,1.04,'(d)','Units','normalized','FontWeight','bold','FontSize',11,'VerticalAlignment','bottom','Clipping','off');
-legend(ax,{'Solve and bound setup','Stress recovery','Fatigue evaluation'},'Location','northeast','Box','off','FontSize',8);
+grid(ax,'on');ax.XGrid='off';ax.GridAlpha=.12;text(ax,-.12,1.01,'(d)','Units','normalized','FontWeight','bold','FontSize',11,'VerticalAlignment','bottom','Clipping','off');
+legend(ax,{'Solve and bound setup','Stress recovery','Fatigue evaluation'},'Location','northeast','Box','off','FontSize',8,'FontName','Times New Roman','AutoUpdate','off');
 ylim(ax,[0,max(sum(med,2))*1.55]);
 set(findall(f,'Type','axes'),'TickDir','out','Box','off');drawnow;
+% Preserve the full vector canvas around outward labels in tight exports.
+annotation(f,'rectangle',[0,0,1,1],'Color','w','LineWidth',.01,'FaceColor','none');
 savefig(f,fullfile(figureRoot,'Tower_solver_benchmark.fig'));
 exportgraphics(f,fullfile(figureRoot,'Tower_solver_benchmark.pdf'),'ContentType','vector','BackgroundColor','white');
 print(f,fullfile(figureRoot,'Tower_solver_benchmark.svg'),'-dsvg','-painters');

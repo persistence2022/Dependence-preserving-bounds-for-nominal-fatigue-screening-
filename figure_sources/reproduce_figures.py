@@ -9,6 +9,7 @@ from panel_style import apply as apply_panel_style
 from notation_style import apply as apply_notation
 from publication_math_overlay import replace_drawing_strings,replace_svg_strings
 from publication_overlay import apply as apply_layout, normalize_svg_fonts
+from legend_layout import apply as apply_legend_layout
 ROOT=Path(__file__).resolve().parent
 NATIVE=ROOT/'plot_sources';FINAL=NATIVE/'publication_figures/07_code/figure_native';OLD=NATIVE/'analytical_figures/numerical_analysis/04_code/python'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -53,7 +54,7 @@ def main():
             if id(d) in seen:return
             if num not in ('WORKFLOW','ENVELOPE','MECHANICAL','DECISIONS'):
                 layout_changes.extend(apply_layout(d,num))
-            layout_changes.extend(apply_panel_style(d,publication_num));layout_changes.extend(apply_notation(d));seen.add(id(d))
+            layout_changes.extend(apply_panel_style(d,publication_num));layout_changes.extend(apply_notation(d));layout_changes.extend(apply_legend_layout(d,publication_num));seen.add(id(d))
         def svg_export(d,*a,**k):before(d);return original_svg(d,*a,**k)
         def pdf_export(d,*a,**k):before(d);return original_pdf(d,*a,**k)
         renderSVG.drawToFile=svg_export;renderPDF.drawToFile=pdf_export
