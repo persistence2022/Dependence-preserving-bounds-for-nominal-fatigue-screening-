@@ -1,6 +1,6 @@
 # Software and data guide
 
-Dependence-preserving bounds for nominal fatigue screening under uncertain stress transfer
+Dependence-preserving bounds for nominal fatigue screening of lattice wind turbine towers
 
 ## Requirements
 

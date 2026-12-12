@@ -1,4 +1,4 @@
-Dependence-preserving bounds for nominal fatigue screening under uncertain stress transfer
+Dependence-preserving bounds for nominal fatigue screening of lattice wind turbine towers
 
 Detailed software operation, input-file layouts and output interpretation are provided in Software_and_Data_Guide.md.
 COMPUTATION
